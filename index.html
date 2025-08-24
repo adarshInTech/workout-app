@@ -1,2019 +1,2136 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🏋️ Ultimate Science-Based Hypertrophy Plan - Complete 7-Day Program</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      🏋️ Ultimate Science-Based Hypertrophy Plan - Complete 7-Day Program
+    </title>
     <style>
-        :root {
-            --primary-color: #1fb8cd;
-            --primary-dark: #127b91;
-            --secondary-color: #36c4dd;
-            --accent-color: #ff6b35;
-            --bg-color: #ffffff;
-            --surface-color: #f8f9fa;
-            --text-color: #2c3e50;
-            --text-muted: #6c757d;
-            --border-color: #e9ecef;
-            --success-color: #28a745;
-            --warning-color: #ffc107;
-            --error-color: #dc3545;
-            --shadow: 0 4px 16px rgba(0,0,0,0.1);
-            --shadow-lg: 0 8px 32px rgba(0,0,0,0.15);
-            --border-radius: 12px;
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
+      :root {
+        --primary-color: #1fb8cd;
+        --primary-dark: #127b91;
+        --secondary-color: #36c4dd;
+        --accent-color: #ff6b35;
+        --bg-color: #ffffff;
+        --surface-color: #f8f9fa;
+        --text-color: #2c3e50;
+        --text-muted: #6c757d;
+        --border-color: #e9ecef;
+        --success-color: #28a745;
+        --warning-color: #ffc107;
+        --error-color: #dc3545;
+        --shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.15);
+        --border-radius: 12px;
+        --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
 
-        /* Dark Mode Variables */
-        body.dark-mode {
-            --bg-color: #121212;
-            --surface-color: #1e1e1e;
-            --text-color: #e0e0e0;
-            --text-muted: #b0b0b0;
-            --border-color: #333333;
-            --shadow: 0 4px 16px rgba(0,0,0,0.3);
-            --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
-        }
+      /* Dark Mode Variables */
+      body.dark-mode {
+        --bg-color: #121212;
+        --surface-color: #1e1e1e;
+        --text-color: #e0e0e0;
+        --text-muted: #b0b0b0;
+        --border-color: #333333;
+        --shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+        --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+      }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            color: var(--text-color);
-            line-height: 1.6;
-            transition: var(--transition);
-        }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        color: var(--text-color);
+        line-height: 1.6;
+        transition: var(--transition);
+      }
 
-        body.dark-mode {
-            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
-        }
+      body.dark-mode {
+        background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+      }
 
+      .app-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        background: var(--bg-color);
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow-lg);
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+
+      .app-header {
+        text-align: center;
+        padding: 30px 0;
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--primary-dark) 100%
+        );
+        color: white;
+        border-radius: var(--border-radius);
+        margin-bottom: 30px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      body.dark-mode .app-header {
+        background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+      }
+
+      .app-header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>')
+          repeat;
+        pointer-events: none;
+      }
+
+      .app-title {
+        font-size: clamp(1.5rem, 4vw, 2.5rem);
+        font-weight: 800;
+        margin-bottom: 10px;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        position: relative;
+      }
+
+      .app-subtitle {
+        font-size: 1.1rem;
+        opacity: 0.9;
+        position: relative;
+      }
+
+      .controls-bar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+      }
+
+      .control-btn {
+        background: var(--surface-color);
+        border: 2px solid var(--border-color);
+        border-radius: 50px;
+        padding: 12px 18px;
+        cursor: pointer;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        color: var(--text-color);
+        min-width: 120px;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .control-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow);
+        border-color: var(--primary-color);
+      }
+
+      .control-btn.active {
+        background: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+      }
+
+      body.dark-mode .control-btn {
+        background: #2a2a2a;
+        border-color: #444444;
+        color: var(--text-color);
+      }
+
+      body.dark-mode .control-btn:hover {
+        border-color: var(--primary-color);
+        background: #333333;
+      }
+
+      .day-navigation {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 15px;
+        margin-bottom: 30px;
+        padding: 20px;
+        background: var(--surface-color);
+        border-radius: var(--border-radius);
+      }
+
+      .day-btn {
+        background: white;
+        border: 2px solid var(--border-color);
+        border-radius: var(--border-radius);
+        padding: 15px;
+        cursor: pointer;
+        transition: var(--transition);
+        text-align: center;
+        font-weight: 600;
+        color: var(--text-color);
+        position: relative;
+        overflow: hidden;
+      }
+
+      body.dark-mode .day-btn {
+        background: #2a2a2a;
+        border-color: #444444;
+        color: var(--text-color);
+      }
+
+      .day-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow);
+        border-color: var(--primary-color);
+      }
+
+      body.dark-mode .day-btn:hover {
+        background: #333333;
+      }
+
+      .day-btn.active {
+        background: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+        transform: translateY(-3px);
+        box-shadow: var(--shadow);
+      }
+
+      .day-title {
+        font-size: 0.9rem;
+        font-weight: 800;
+        margin-bottom: 5px;
+      }
+
+      .day-muscles {
+        font-size: 0.8rem;
+        opacity: 0.8;
+        display: flex;
+        justify-content: center;
+        gap: 3px;
+        flex-wrap: wrap;
+      }
+
+      .workout-content {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 30px;
+        box-shadow: var(--shadow);
+      }
+
+      body.dark-mode .workout-content {
+        background: var(--surface-color);
+        color: var(--text-color);
+      }
+
+      .workout-header {
+        text-align: center;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid var(--border-color);
+      }
+
+      .workout-title {
+        font-size: 2rem;
+        font-weight: 800;
+        color: var(--primary-dark);
+        margin-bottom: 10px;
+      }
+
+      body.dark-mode .workout-title {
+        color: var(--primary-color);
+      }
+
+      .workout-meta {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+      }
+
+      .meta-item {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .exercises-grid {
+        display: grid;
+        gap: 20px;
+      }
+
+      .exercise-card {
+        background: var(--surface-color);
+        border-radius: var(--border-radius);
+        padding: 25px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        transition: var(--transition);
+        border-left: 4px solid var(--primary-color);
+        position: relative;
+      }
+
+      body.dark-mode .exercise-card {
+        background: #2a2a2a;
+        color: var(--text-color);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .exercise-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow);
+      }
+
+      .exercise-card.completed {
+        background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+        border-left-color: var(--success-color);
+      }
+
+      body.dark-mode .exercise-card.completed {
+        background: linear-gradient(135deg, #1e3a1e 0%, #2d4a2d 100%);
+      }
+
+      .exercise-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 15px;
+        gap: 15px;
+      }
+
+      .exercise-info {
+        flex: 1;
+      }
+
+      .exercise-name {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--text-color);
+        margin-bottom: 8px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .exercise-tier {
+        background: var(--primary-color);
+        color: white;
+        padding: 4px 8px;
+        border-radius: 20px;
+        font-size: 0.7rem;
+        font-weight: 600;
+      }
+
+      .exercise-tier.compound {
+        background: var(--accent-color);
+      }
+
+      .exercise-tier.isolation {
+        background: var(--warning-color);
+        color: var(--text-color);
+      }
+
+      body.dark-mode .exercise-tier.isolation {
+        color: #000;
+      }
+
+      .muscle-targeting {
+        margin-bottom: 15px;
+      }
+
+      .primary-muscle {
+        display: inline-block;
+        background: var(--primary-color);
+        color: white;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .secondary-muscles {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .secondary-muscle {
+        background: white;
+        border: 1px solid var(--border-color);
+        padding: 4px 8px;
+        border-radius: 15px;
+        font-size: 0.75rem;
+        color: var(--text-muted);
+      }
+
+      body.dark-mode .secondary-muscle {
+        background: #333333;
+        border-color: #555555;
+        color: var(--text-muted);
+      }
+
+      .exercise-specs {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .spec-item {
+        background: white;
+        padding: 12px;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      }
+
+      body.dark-mode .spec-item {
+        background: #333333;
+        color: var(--text-color);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      }
+
+      .spec-label {
+        font-size: 0.8rem;
+        color: var(--text-muted);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .spec-value {
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--text-color);
+        margin-top: 4px;
+        display: block;
+      }
+
+      .exercise-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+
+      .checkbox-container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        user-select: none;
+      }
+
+      .custom-checkbox {
+        width: 24px;
+        height: 24px;
+        border: 2px solid var(--border-color);
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+        background: white;
+      }
+
+      body.dark-mode .custom-checkbox {
+        background: #333333;
+        border-color: #555555;
+      }
+
+      .custom-checkbox.checked {
+        background: var(--success-color);
+        border-color: var(--success-color);
+        color: white;
+      }
+
+      .action-buttons {
+        display: flex;
+        gap: 10px;
+      }
+
+      .action-btn {
+        background: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.85rem;
+        font-weight: 600;
+        transition: var(--transition);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .action-btn:hover {
+        background: var(--primary-dark);
+        transform: translateY(-1px);
+      }
+
+      .action-btn.timer {
+        background: var(--accent-color);
+      }
+
+      .action-btn.timer:hover {
+        background: #e55a2b;
+      }
+
+      /* Timer Modal */
+      .modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(5px);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+      }
+
+      .modal.active {
+        display: flex;
+      }
+
+      .modal-content {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 40px;
+        max-width: 400px;
+        width: 90%;
+        text-align: center;
+        box-shadow: var(--shadow-lg);
+        transform: scale(0.9);
+        opacity: 0;
+        transition: var(--transition);
+      }
+
+      body.dark-mode .modal-content {
+        background: var(--surface-color);
+        color: var(--text-color);
+      }
+
+      .modal.active .modal-content {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      .timer-display {
+        font-size: 3rem;
+        font-weight: 800;
+        color: var(--primary-color);
+        margin: 20px 0;
+        font-family: "Courier New", monospace;
+      }
+
+      .timer-controls {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 20px 0;
+      }
+
+      .timer-preset {
+        background: var(--surface-color);
+        border: 2px solid var(--border-color);
+        border-radius: 8px;
+        padding: 10px 15px;
+        cursor: pointer;
+        transition: var(--transition);
+        font-weight: 600;
+      }
+
+      body.dark-mode .timer-preset {
+        background: #333333;
+        border-color: #555555;
+        color: var(--text-color);
+      }
+
+      .timer-preset:hover,
+      .timer-preset.active {
+        background: var(--primary-color);
+        color: white;
+        border-color: var(--primary-color);
+      }
+
+      .timer-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .timer-btn {
+        background: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: var(--transition);
+      }
+
+      .timer-btn:hover {
+        background: var(--primary-dark);
+      }
+
+      .timer-btn.secondary {
+        background: var(--surface-color);
+        color: var(--text-color);
+        border: 2px solid var(--border-color);
+      }
+
+      body.dark-mode .timer-btn.secondary {
+        background: #333333;
+        border-color: #555555;
+      }
+
+      .timer-btn.secondary:hover {
+        background: var(--border-color);
+      }
+
+      body.dark-mode .timer-btn.secondary:hover {
+        background: #444444;
+      }
+
+      .progress-summary {
+        background: var(--surface-color);
+        border-radius: var(--border-radius);
+        padding: 25px;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .progress-ring {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 15px;
+        position: relative;
+      }
+
+      .progress-circle {
+        transform: rotate(-90deg);
+        width: 100%;
+        height: 100%;
+      }
+
+      .progress-circle-bg {
+        fill: none;
+        stroke: var(--border-color);
+        stroke-width: 8;
+      }
+
+      .progress-circle-fill {
+        fill: none;
+        stroke: var(--primary-color);
+        stroke-width: 8;
+        stroke-linecap: round;
+        stroke-dasharray: 377;
+        stroke-dashoffset: 377;
+        transition: stroke-dashoffset 1s ease;
+      }
+
+      .progress-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: var(--primary-color);
+      }
+
+      .progress-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .stat-item {
+        background: white;
+        padding: 15px;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      }
+
+      body.dark-mode .stat-item {
+        background: #2a2a2a;
+        color: var(--text-color);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      }
+
+      .stat-value {
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: var(--primary-color);
+      }
+
+      .stat-label {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-top: 5px;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
         .app-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-            background: var(--bg-color);
-            border-radius: var(--border-radius);
-            box-shadow: var(--shadow-lg);
-            margin-top: 20px;
-            margin-bottom: 20px;
-        }
-
-        .app-header {
-            text-align: center;
-            padding: 30px 0;
-            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
-            color: white;
-            border-radius: var(--border-radius);
-            margin-bottom: 30px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        body.dark-mode .app-header {
-            background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
-        }
-
-        .app-header::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
-            pointer-events: none;
-        }
-
-        .app-title {
-            font-size: clamp(1.5rem, 4vw, 2.5rem);
-            font-weight: 800;
-            margin-bottom: 10px;
-            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
-            position: relative;
-        }
-
-        .app-subtitle {
-            font-size: 1.1rem;
-            opacity: 0.9;
-            position: relative;
-        }
-
-        .controls-bar {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 30px;
-            flex-wrap: wrap;
-        }
-
-        .control-btn {
-            background: var(--surface-color);
-            border: 2px solid var(--border-color);
-            border-radius: 50px;
-            padding: 12px 18px;
-            cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-weight: 600;
-            color: var(--text-color);
-            min-width: 120px;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .control-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: var(--shadow);
-            border-color: var(--primary-color);
-        }
-
-        .control-btn.active {
-            background: var(--primary-color);
-            color: white;
-            border-color: var(--primary-color);
-        }
-
-        body.dark-mode .control-btn {
-            background: #2a2a2a;
-            border-color: #444444;
-            color: var(--text-color);
-        }
-
-        body.dark-mode .control-btn:hover {
-            border-color: var(--primary-color);
-            background: #333333;
+          margin: 10px;
+          padding: 15px;
         }
 
         .day-navigation {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-            gap: 15px;
-            margin-bottom: 30px;
-            padding: 20px;
-            background: var(--surface-color);
-            border-radius: var(--border-radius);
+          grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+          gap: 10px;
+          padding: 15px;
         }
 
         .day-btn {
-            background: white;
-            border: 2px solid var(--border-color);
-            border-radius: var(--border-radius);
-            padding: 15px;
-            cursor: pointer;
-            transition: var(--transition);
-            text-align: center;
-            font-weight: 600;
-            color: var(--text-color);
-            position: relative;
-            overflow: hidden;
-        }
-
-        body.dark-mode .day-btn {
-            background: #2a2a2a;
-            border-color: #444444;
-            color: var(--text-color);
-        }
-
-        .day-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: var(--shadow);
-            border-color: var(--primary-color);
-        }
-
-        body.dark-mode .day-btn:hover {
-            background: #333333;
-        }
-
-        .day-btn.active {
-            background: var(--primary-color);
-            color: white;
-            border-color: var(--primary-color);
-            transform: translateY(-3px);
-            box-shadow: var(--shadow);
-        }
-
-        .day-title {
-            font-size: 0.9rem;
-            font-weight: 800;
-            margin-bottom: 5px;
+          padding: 10px 5px;
+          font-size: 0.85rem;
         }
 
         .day-muscles {
-            font-size: 0.8rem;
-            opacity: 0.8;
-            display: flex;
-            justify-content: center;
-            gap: 3px;
-            flex-wrap: wrap;
+          font-size: 0.7rem;
         }
 
         .workout-content {
-            background: white;
-            border-radius: var(--border-radius);
-            padding: 30px;
-            box-shadow: var(--shadow);
-        }
-
-        body.dark-mode .workout-content {
-            background: var(--surface-color);
-            color: var(--text-color);
-        }
-
-        .workout-header {
-            text-align: center;
-            margin-bottom: 30px;
-            padding-bottom: 20px;
-            border-bottom: 2px solid var(--border-color);
-        }
-
-        .workout-title {
-            font-size: 2rem;
-            font-weight: 800;
-            color: var(--primary-dark);
-            margin-bottom: 10px;
-        }
-
-        body.dark-mode .workout-title {
-            color: var(--primary-color);
-        }
-
-        .workout-meta {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        .meta-item {
-            display: flex;
-            align-items: center;
-            gap: 5px;
-        }
-
-        .exercises-grid {
-            display: grid;
-            gap: 20px;
+          padding: 20px;
         }
 
         .exercise-card {
-            background: var(--surface-color);
-            border-radius: var(--border-radius);
-            padding: 25px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-            transition: var(--transition);
-            border-left: 4px solid var(--primary-color);
-            position: relative;
-        }
-
-        body.dark-mode .exercise-card {
-            background: #2a2a2a;
-            color: var(--text-color);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-        }
-
-        .exercise-card:hover {
-            transform: translateY(-2px);
-            box-shadow: var(--shadow);
-        }
-
-        .exercise-card.completed {
-            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
-            border-left-color: var(--success-color);
-        }
-
-        body.dark-mode .exercise-card.completed {
-            background: linear-gradient(135deg, #1e3a1e 0%, #2d4a2d 100%);
-        }
-
-        .exercise-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 15px;
-            gap: 15px;
-        }
-
-        .exercise-info {
-            flex: 1;
-        }
-
-        .exercise-name {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--text-color);
-            margin-bottom: 8px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .exercise-tier {
-            background: var(--primary-color);
-            color: white;
-            padding: 4px 8px;
-            border-radius: 20px;
-            font-size: 0.7rem;
-            font-weight: 600;
-        }
-
-        .exercise-tier.compound {
-            background: var(--accent-color);
-        }
-
-        .exercise-tier.isolation {
-            background: var(--warning-color);
-            color: var(--text-color);
-        }
-
-        body.dark-mode .exercise-tier.isolation {
-            color: #000;
-        }
-
-        .muscle-targeting {
-            margin-bottom: 15px;
-        }
-
-        .primary-muscle {
-            display: inline-block;
-            background: var(--primary-color);
-            color: white;
-            padding: 6px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            margin-bottom: 8px;
-        }
-
-        .secondary-muscles {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-        }
-
-        .secondary-muscle {
-            background: white;
-            border: 1px solid var(--border-color);
-            padding: 4px 8px;
-            border-radius: 15px;
-            font-size: 0.75rem;
-            color: var(--text-muted);
-        }
-
-        body.dark-mode .secondary-muscle {
-            background: #333333;
-            border-color: #555555;
-            color: var(--text-muted);
+          padding: 20px;
         }
 
         .exercise-specs {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-            gap: 15px;
-            margin-bottom: 20px;
-        }
-
-        .spec-item {
-            background: white;
-            padding: 12px;
-            border-radius: 8px;
-            text-align: center;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-        }
-
-        body.dark-mode .spec-item {
-            background: #333333;
-            color: var(--text-color);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.3);
-        }
-
-        .spec-label {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .spec-value {
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--text-color);
-            margin-top: 4px;
-            display: block;
+          grid-template-columns: repeat(2, 1fr);
         }
 
         .exercise-actions {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .checkbox-container {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            cursor: pointer;
-            user-select: none;
-        }
-
-        .custom-checkbox {
-            width: 24px;
-            height: 24px;
-            border: 2px solid var(--border-color);
-            border-radius: 6px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
-            background: white;
-        }
-
-        body.dark-mode .custom-checkbox {
-            background: #333333;
-            border-color: #555555;
-        }
-
-        .custom-checkbox.checked {
-            background: var(--success-color);
-            border-color: var(--success-color);
-            color: white;
+          flex-direction: column;
+          align-items: stretch;
         }
 
         .action-buttons {
-            display: flex;
-            gap: 10px;
-        }
-
-        .action-btn {
-            background: var(--primary-color);
-            color: white;
-            border: none;
-            padding: 8px 16px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.85rem;
-            font-weight: 600;
-            transition: var(--transition);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .action-btn:hover {
-            background: var(--primary-dark);
-            transform: translateY(-1px);
-        }
-
-        .action-btn.timer {
-            background: var(--accent-color);
-        }
-
-        .action-btn.timer:hover {
-            background: #e55a2b;
-        }
-
-        /* Timer Modal */
-        .modal {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.6);
-            backdrop-filter: blur(5px);
-            display: none;
-            justify-content: center;
-            align-items: center;
-            z-index: 1000;
-        }
-
-        .modal.active {
-            display: flex;
+          justify-content: center;
         }
 
         .modal-content {
-            background: white;
-            border-radius: var(--border-radius);
-            padding: 40px;
-            max-width: 400px;
-            width: 90%;
-            text-align: center;
-            box-shadow: var(--shadow-lg);
-            transform: scale(0.9);
-            opacity: 0;
-            transition: var(--transition);
-        }
-
-        body.dark-mode .modal-content {
-            background: var(--surface-color);
-            color: var(--text-color);
-        }
-
-        .modal.active .modal-content {
-            transform: scale(1);
-            opacity: 1;
+          padding: 30px 20px;
         }
 
         .timer-display {
-            font-size: 3rem;
-            font-weight: 800;
-            color: var(--primary-color);
-            margin: 20px 0;
-            font-family: 'Courier New', monospace;
+          font-size: 2.5rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .app-title {
+          font-size: 1.5rem;
         }
 
-        .timer-controls {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin: 20px 0;
+        .day-navigation {
+          grid-template-columns: repeat(2, 1fr);
         }
 
-        .timer-preset {
-            background: var(--surface-color);
-            border: 2px solid var(--border-color);
-            border-radius: 8px;
-            padding: 10px 15px;
-            cursor: pointer;
-            transition: var(--transition);
-            font-weight: 600;
+        .exercise-specs {
+          grid-template-columns: 1fr;
         }
 
-        body.dark-mode .timer-preset {
-            background: #333333;
-            border-color: #555555;
-            color: var(--text-color);
+        .day-muscles {
+          display: none;
         }
 
-        .timer-preset:hover,
-        .timer-preset.active {
-            background: var(--primary-color);
-            color: white;
-            border-color: var(--primary-color);
+        .controls-bar {
+          flex-direction: column;
+          gap: 10px;
         }
 
-        .timer-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 20px;
+        .control-btn {
+          width: 100%;
         }
+      }
 
-        .timer-btn {
-            background: var(--primary-color);
-            color: white;
-            border: none;
-            padding: 12px 24px;
-            border-radius: 8px;
-            cursor: pointer;
-            font-weight: 600;
-            transition: var(--transition);
+      /* Animations */
+      @keyframes checkmark {
+        0% {
+          transform: scale(0);
         }
-
-        .timer-btn:hover {
-            background: var(--primary-dark);
+        50% {
+          transform: scale(1.2);
         }
-
-        .timer-btn.secondary {
-            background: var(--surface-color);
-            color: var(--text-color);
-            border: 2px solid var(--border-color);
+        100% {
+          transform: scale(1);
         }
+      }
 
-        body.dark-mode .timer-btn.secondary {
-            background: #333333;
-            border-color: #555555;
+      .custom-checkbox.checked::after {
+        content: "✓";
+        animation: checkmark 0.3s ease;
+      }
+
+      @keyframes ripple {
+        0% {
+          transform: scale(0);
+          opacity: 1;
         }
-
-        .timer-btn.secondary:hover {
-            background: var(--border-color);
+        100% {
+          transform: scale(2);
+          opacity: 0;
         }
+      }
 
-        body.dark-mode .timer-btn.secondary:hover {
-            background: #444444;
+      .ripple-effect {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.6);
+        pointer-events: none;
+        animation: ripple 0.6s ease;
+      }
+
+      /* Success animations */
+      @keyframes bounce {
+        0%,
+        20%,
+        53%,
+        80%,
+        100% {
+          transform: translate3d(0, 0, 0);
         }
-
-        .progress-summary {
-            background: var(--surface-color);
-            border-radius: var(--border-radius);
-            padding: 25px;
-            text-align: center;
-            margin-bottom: 20px;
+        40%,
+        43% {
+          transform: translate3d(0, -8px, 0);
         }
-
-        .progress-ring {
-            width: 120px;
-            height: 120px;
-            margin: 0 auto 15px;
-            position: relative;
+        70% {
+          transform: translate3d(0, -4px, 0);
         }
-
-        .progress-circle {
-            transform: rotate(-90deg);
-            width: 100%;
-            height: 100%;
+        90% {
+          transform: translate3d(0, -2px, 0);
         }
+      }
 
-        .progress-circle-bg {
-            fill: none;
-            stroke: var(--border-color);
-            stroke-width: 8;
-        }
+      .exercise-card.completed {
+        animation: bounce 0.6s ease;
+      }
 
-        .progress-circle-fill {
-            fill: none;
-            stroke: var(--primary-color);
-            stroke-width: 8;
-            stroke-linecap: round;
-            stroke-dasharray: 377;
-            stroke-dashoffset: 377;
-            transition: stroke-dashoffset 1s ease;
-        }
+      /* Notification styles */
+      .notification {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: var(--success-color);
+        color: white;
+        padding: 15px 20px;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+        z-index: 1001;
+        transform: translateX(100%);
+        transition: var(--transition);
+        max-width: 300px;
+      }
 
-        .progress-text {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            font-size: 1.5rem;
-            font-weight: 800;
-            color: var(--primary-color);
-        }
+      .notification.show {
+        transform: translateX(0);
+      }
 
-        .progress-stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-            gap: 15px;
-            margin-top: 20px;
-        }
+      .notification.error {
+        background: var(--error-color);
+      }
 
-        .stat-item {
-            background: white;
-            padding: 15px;
-            border-radius: 8px;
-            text-align: center;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-        }
-
-        body.dark-mode .stat-item {
-            background: #2a2a2a;
-            color: var(--text-color);
-            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
-        }
-
-        .stat-value {
-            font-size: 1.5rem;
-            font-weight: 800;
-            color: var(--primary-color);
-        }
-
-        .stat-label {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-top: 5px;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .app-container {
-                margin: 10px;
-                padding: 15px;
-            }
-
-            .day-navigation {
-                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-                gap: 10px;
-                padding: 15px;
-            }
-
-            .day-btn {
-                padding: 10px 5px;
-                font-size: 0.85rem;
-            }
-
-            .day-muscles {
-                font-size: 0.7rem;
-            }
-
-            .workout-content {
-                padding: 20px;
-            }
-
-            .exercise-card {
-                padding: 20px;
-            }
-
-            .exercise-specs {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .exercise-actions {
-                flex-direction: column;
-                align-items: stretch;
-            }
-
-            .action-buttons {
-                justify-content: center;
-            }
-
-            .modal-content {
-                padding: 30px 20px;
-            }
-
-            .timer-display {
-                font-size: 2.5rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .app-title {
-                font-size: 1.5rem;
-            }
-
-            .day-navigation {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .exercise-specs {
-                grid-template-columns: 1fr;
-            }
-
-            .day-muscles {
-                display: none;
-            }
-
-            .controls-bar {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .control-btn {
-                width: 100%;
-            }
-        }
-
-        /* Animations */
-        @keyframes checkmark {
-            0% {
-                transform: scale(0);
-            }
-            50% {
-                transform: scale(1.2);
-            }
-            100% {
-                transform: scale(1);
-            }
-        }
-
-        .custom-checkbox.checked::after {
-            content: "✓";
-            animation: checkmark 0.3s ease;
-        }
-
-        @keyframes ripple {
-            0% {
-                transform: scale(0);
-                opacity: 1;
-            }
-            100% {
-                transform: scale(2);
-                opacity: 0;
-            }
-        }
-
-        .ripple-effect {
-            position: absolute;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.6);
-            pointer-events: none;
-            animation: ripple 0.6s ease;
-        }
-
-        /* Success animations */
-        @keyframes bounce {
-            0%, 20%, 53%, 80%, 100% {
-                transform: translate3d(0,0,0);
-            }
-            40%, 43% {
-                transform: translate3d(0, -8px, 0);
-            }
-            70% {
-                transform: translate3d(0, -4px, 0);
-            }
-            90% {
-                transform: translate3d(0, -2px, 0);
-            }
-        }
-
-        .exercise-card.completed {
-            animation: bounce 0.6s ease;
-        }
-
-        /* Notification styles */
-        .notification {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background: var(--success-color);
-            color: white;
-            padding: 15px 20px;
-            border-radius: var(--border-radius);
-            box-shadow: var(--shadow);
-            z-index: 1001;
-            transform: translateX(100%);
-            transition: var(--transition);
-            max-width: 300px;
-        }
-
-        .notification.show {
-            transform: translateX(0);
-        }
-
-        .notification.error {
-            background: var(--error-color);
-        }
-
-        .notification.warning {
-            background: var(--warning-color);
-            color: var(--text-color);
-        }
+      .notification.warning {
+        background: var(--warning-color);
+        color: var(--text-color);
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <div class="app-container">
-        <div class="app-header">
-            <div class="app-title">🏋️ Ultimate Science-Based Hypertrophy Plan</div>
-            <div class="app-subtitle">Complete 7-Day Research-Backed Training Program</div>
+      <div class="app-header">
+        <div class="app-title">🏋️ Ultimate Science-Based Hypertrophy Plan</div>
+        <div class="app-subtitle">
+          Complete 7-Day Research-Backed Training Program
         </div>
+      </div>
 
-        <div class="controls-bar">
-            <button class="control-btn" id="audioToggle">
-                🔊 Audio: ON
-            </button>
-            <button class="control-btn" id="vibrationToggle">
-                📳 Vibration: ON
-            </button>
-            <button class="control-btn" id="darkModeToggle">
-                🌙 Dark Mode: OFF
-            </button>
-            <button class="control-btn" id="resetProgress">
-                🔄 Reset Progress
-            </button>
+      <div class="controls-bar">
+        <button class="control-btn" id="audioToggle">🔊 Audio: ON</button>
+        <button class="control-btn" id="vibrationToggle">
+          📳 Vibration: ON
+        </button>
+        <button class="control-btn" id="darkModeToggle">
+          🌙 Dark Mode: OFF
+        </button>
+        <button class="control-btn" id="resetProgress">
+          🔄 Reset Progress
+        </button>
+      </div>
+
+      <div class="progress-summary">
+        <div class="progress-ring">
+          <svg class="progress-circle">
+            <circle cx="60" cy="60" r="50" class="progress-circle-bg"></circle>
+            <circle
+              cx="60"
+              cy="60"
+              r="50"
+              class="progress-circle-fill"
+              id="progressCircle"
+            ></circle>
+          </svg>
+          <div class="progress-text" id="progressText">0%</div>
         </div>
+        <div class="progress-stats">
+          <div class="stat-item">
+            <div class="stat-value" id="completedExercises">0</div>
+            <div class="stat-label">Completed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="totalExercises">0</div>
+            <div class="stat-label">Total</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="activeDays">0</div>
+            <div class="stat-label">Active Days</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="weeklyVolume">154</div>
+            <div class="stat-label">Weekly Sets</div>
+          </div>
+        </div>
+      </div>
 
-        <div class="progress-summary">
-            <div class="progress-ring">
-                <svg class="progress-circle">
-                    <circle cx="60" cy="60" r="50" class="progress-circle-bg"></circle>
-                    <circle cx="60" cy="60" r="50" class="progress-circle-fill" id="progressCircle"></circle>
-                </svg>
-                <div class="progress-text" id="progressText">0%</div>
+      <div class="day-navigation">
+        <button class="day-btn active" data-day="monday">
+          <div class="day-title">MON - PUSH A</div>
+          <div class="day-muscles">💪🔥💥</div>
+        </button>
+        <button class="day-btn" data-day="tuesday">
+          <div class="day-title">TUE - PULL A</div>
+          <div class="day-muscles">🎯💪🔙</div>
+        </button>
+        <button class="day-btn" data-day="wednesday">
+          <div class="day-title">WED - LEGS A</div>
+          <div class="day-muscles">🦵🔥🍑🦶</div>
+        </button>
+        <button class="day-btn" data-day="thursday">
+          <div class="day-title">THU - PUSH B</div>
+          <div class="day-muscles">💪🔥💥✋❤️</div>
+        </button>
+        <button class="day-btn" data-day="friday">
+          <div class="day-title">FRI - PULL B</div>
+          <div class="day-muscles">🎯💪⛰️🎯❤️</div>
+        </button>
+        <button class="day-btn" data-day="saturday">
+          <div class="day-title">SAT - LEGS B</div>
+          <div class="day-muscles">🦵🔥🍑🦶❤️</div>
+        </button>
+        <button class="day-btn" data-day="sunday">
+          <div class="day-title">SUN - RECOVERY</div>
+          <div class="day-muscles">⚡🤸❤️</div>
+        </button>
+      </div>
+
+      <div class="workout-content">
+        <div class="workout-header">
+          <div class="workout-title" id="workoutTitle">
+            PUSH A - Chest, Shoulders, Triceps
+          </div>
+          <div class="workout-meta">
+            <div class="meta-item">
+              ⏱️ <span id="workoutDuration">75-90 minutes</span>
             </div>
-            <div class="progress-stats">
-                <div class="stat-item">
-                    <div class="stat-value" id="completedExercises">0</div>
-                    <div class="stat-label">Completed</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-value" id="totalExercises">0</div>
-                    <div class="stat-label">Total</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-value" id="activeDays">0</div>
-                    <div class="stat-label">Active Days</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-value" id="weeklyVolume">154</div>
-                    <div class="stat-label">Weekly Sets</div>
-                </div>
+            <div class="meta-item">
+              💪 <span id="exerciseCount">9 exercises</span>
             </div>
+            <div class="meta-item">
+              🔥 <span id="workoutFocus">Upper Body Push Muscles</span>
+            </div>
+          </div>
         </div>
 
-        <div class="day-navigation">
-            <button class="day-btn active" data-day="monday">
-                <div class="day-title">MON - PUSH A</div>
-                <div class="day-muscles">💪🔥💥</div>
-            </button>
-            <button class="day-btn" data-day="tuesday">
-                <div class="day-title">TUE - PULL A</div>
-                <div class="day-muscles">🎯💪🔙</div>
-            </button>
-            <button class="day-btn" data-day="wednesday">
-                <div class="day-title">WED - LEGS A</div>
-                <div class="day-muscles">🦵🔥🍑🦶</div>
-            </button>
-            <button class="day-btn" data-day="thursday">
-                <div class="day-title">THU - PUSH B</div>
-                <div class="day-muscles">💪🔥💥✋❤️</div>
-            </button>
-            <button class="day-btn" data-day="friday">
-                <div class="day-title">FRI - PULL B</div>
-                <div class="day-muscles">🎯💪⛰️🎯❤️</div>
-            </button>
-            <button class="day-btn" data-day="saturday">
-                <div class="day-title">SAT - LEGS B</div>
-                <div class="day-muscles">🦵🔥🍑🦶❤️</div>
-            </button>
-            <button class="day-btn" data-day="sunday">
-                <div class="day-title">SUN - RECOVERY</div>
-                <div class="day-muscles">⚡🤸❤️</div>
-            </button>
+        <div class="exercises-grid" id="exercisesContainer">
+          <!-- Exercises will be dynamically loaded here -->
         </div>
-
-        <div class="workout-content">
-            <div class="workout-header">
-                <div class="workout-title" id="workoutTitle">PUSH A - Chest, Shoulders, Triceps</div>
-                <div class="workout-meta">
-                    <div class="meta-item">⏱️ <span id="workoutDuration">75-90 minutes</span></div>
-                    <div class="meta-item">💪 <span id="exerciseCount">9 exercises</span></div>
-                    <div class="meta-item">🔥 <span id="workoutFocus">Upper Body Push Muscles</span></div>
-                </div>
-            </div>
-
-            <div class="exercises-grid" id="exercisesContainer">
-                <!-- Exercises will be dynamically loaded here -->
-            </div>
-        </div>
+      </div>
     </div>
 
     <!-- Timer Modal -->
     <div class="modal" id="timerModal">
-        <div class="modal-content">
-            <h3>Rest Timer</h3>
-            <div class="timer-display" id="timerDisplay">03:00</div>
-            
-            <div class="timer-controls">
-                <button class="timer-preset" data-time="90">90s</button>
-                <button class="timer-preset active" data-time="180">3min</button>
-                <button class="timer-preset" data-time="240">4min</button>
-            </div>
-            
-            <div class="timer-buttons">
-                <button class="timer-btn" id="startTimer">Start</button>
-                <button class="timer-btn secondary" id="resetTimer">Reset</button>
-                <button class="timer-btn secondary" id="closeTimer">Close</button>
-            </div>
+      <div class="modal-content">
+        <h3>Rest Timer</h3>
+        <div class="timer-display" id="timerDisplay">03:00</div>
+
+        <div class="timer-controls">
+          <button class="timer-preset" data-time="90">90s</button>
+          <button class="timer-preset active" data-time="180">3min</button>
+          <button class="timer-preset" data-time="240">4min</button>
         </div>
+
+        <div class="timer-buttons">
+          <button class="timer-btn" id="startTimer">Start</button>
+          <button class="timer-btn secondary" id="resetTimer">Reset</button>
+          <button class="timer-btn secondary" id="closeTimer">Close</button>
+        </div>
+      </div>
     </div>
 
     <script>
-        class UltimateHypertrophyApp {
-            constructor() {
-                // Enhanced audio settings with improved tap sound
-                this.audioEnabled = true;
-                this.vibrationEnabled = true;
-                this.darkModeEnabled = false;
-                this.audioContext = null;
-                
-                // Updated sound frequencies for better tap experience
-                this.sounds = {
-                    tap: { frequency: 1150, duration: 0.06, type: 'square' },
-                    success: { frequency: 600, duration: 0.3, type: 'sine' },
-                    complete: { frequency: 800, duration: 0.4, type: 'sine' },
-                    timer: { frequency: 1000, duration: 0.2, type: 'sine' }
-                };
+      class UltimateHypertrophyApp {
+        constructor() {
+          // Enhanced audio settings with improved tap sound
+          this.audioEnabled = true;
+          this.vibrationEnabled = true;
+          this.darkModeEnabled = false;
+          this.audioContext = null;
 
-                // Complete workout data for all 7 days
-                this.workoutData = {
-                    monday: {
-                        title: "PUSH A - Chest, Shoulders, Triceps",
-                        duration: "75-90 minutes",
-                        focus: "Upper Body Push Muscles",
-                        muscles: "💪 Chest, 🔥 Shoulders, 💥 Triceps",
-                        exercises: [
-                            {
-                                name: "Barbell Bench Press",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "6-8",
-                                load: "75-85% 1RM",
-                                rest: "4 minutes",
-                                primaryMuscle: "💪 Chest (All Fibers)",
-                                secondaryMuscles: ["Triceps (Lateral Head)", "Front Delts (Anterior Fibers)"],
-                                why: "EMG studies show highest overall chest activation. Allows heaviest loads for mechanical tension"
-                            },
-                            {
-                                name: "Incline Dumbbell Press",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "8-10",
-                                load: "70-80% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "💪 Chest (Upper Fibers)",
-                                secondaryMuscles: ["Front Delts (Clavicular Head)", "Triceps (Long Head)"],
-                                why: "Superior upper chest activation compared to flat bench. Unilateral training prevents imbalances"
-                            },
-                            {
-                                name: "Weighted Dips",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 3,
-                                reps: "8-12",
-                                load: "Bodyweight + weight",
-                                rest: "3 minutes",
-                                primaryMuscle: "💪 Chest (Lower Fibers)",
-                                secondaryMuscles: ["Triceps (All Heads)", "Front Delts (Sternal Head)"],
-                                why: "Exceptional lower chest and tricep activation. Full ROM stretch"
-                            },
-                            {
-                                name: "Cable Crossover (Mid-Level)",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "60-70% 1RM equivalent",
-                                rest: "90 seconds",
-                                primaryMuscle: "💪 Chest (Middle Fibers)",
-                                secondaryMuscles: ["Chest (Inner Fibers)"],
-                                why: "Optimal middle chest isolation, constant tension throughout ROM"
-                            },
-                            {
-                                name: "Dumbbell Shoulder Press",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "8-10",
-                                load: "70-80% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🔥 Shoulders (Anterior Head)",
-                                secondaryMuscles: ["Shoulders (Medial Head)", "Triceps (Long Head)"],
-                                why: "Highest EMG activation for front delts, superior to barbell variations"
-                            },
-                            {
-                                name: "Cable Y-Raises (Incline)",
-                                tier: "RESEARCH WINNER",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "Moderate weight",
-                                rest: "90 seconds",
-                                primaryMuscle: "🔥 Shoulders (Medial Head)",
-                                secondaryMuscles: ["Shoulders (Anterior Head)"],
-                                why: "NEW RESEARCH: Highest combined front and lateral delt activation"
-                            },
-                            {
-                                name: "Strict Dumbbell Lateral Raises",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "Focus on form",
-                                rest: "90 seconds",
-                                primaryMuscle: "🔥 Shoulders (Medial Head)",
-                                secondaryMuscles: ["Shoulders (Posterior Head)"],
-                                why: "Second-highest lateral delt activation when performed with strict form"
-                            },
-                            {
-                                name: "Close-Grip Bench Press",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "8-10",
-                                load: "70-80% regular bench",
-                                rest: "3 minutes",
-                                primaryMuscle: "💥 Triceps (All Heads)",
-                                secondaryMuscles: ["Chest (Inner Fibers)", "Front Delts (Anterior Fibers)"],
-                                why: "Best compound tricep movement, allows heavy loading"
-                            },
-                            {
-                                name: "Overhead Tricep Extension (Dumbbell)",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "65-75% 1RM equivalent",
-                                rest: "90 seconds",
-                                primaryMuscle: "💥 Triceps (Long Head)",
-                                secondaryMuscles: ["Triceps (Medial Head)"],
-                                why: "Optimal stretch position for tricep long head"
-                            }
-                        ]
-                    },
-                    tuesday: {
-                        title: "PULL A - Back, Biceps, Rear Delts",
-                        duration: "80-90 minutes",
-                        focus: "Upper Body Pull Muscles",
-                        muscles: "🎯 Back, 💪 Biceps, 🔙 Rear Delts",
-                        exercises: [
-                            {
-                                name: "Pull-ups/Weighted Pull-ups",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "6-10",
-                                load: "Bodyweight + weight",
-                                rest: "4 minutes",
-                                primaryMuscle: "🎯 Lats (All Fibers)",
-                                secondaryMuscles: ["Rhomboids", "Biceps (Long Head)", "Rear Delts"],
-                                why: "Highest lat activation, superior functional movement"
-                            },
-                            {
-                                name: "Barbell Bent-Over Rows",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "6-8",
-                                load: "75-85% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🎯 Lats (Middle Fibers)",
-                                secondaryMuscles: ["Rhomboids", "Mid Traps", "Biceps (Both Heads)"],
-                                why: "Exceptional mid-back and lat development, heavy loading capacity"
-                            },
-                            {
-                                name: "T-Bar Rows",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 3,
-                                reps: "8-10",
-                                load: "70-80% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🎯 Lats (Lower Fibers)",
-                                secondaryMuscles: ["Rhomboids", "Mid Traps", "Rear Delts"],
-                                why: "Optimal grip positioning, reduced lower back stress"
-                            },
-                            {
-                                name: "Wide-Grip Cable Rows",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "70-75% 1RM equivalent",
-                                rest: "2 minutes",
-                                primaryMuscle: "🎯 Lats (Upper Fibers)",
-                                secondaryMuscles: ["Rhomboids", "Mid Traps", "Rear Delts"],
-                                why: "Mid-back emphasis, constant tension"
-                            },
-                            {
-                                name: "Single-Arm Dumbbell Rows",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "10-12 each arm",
-                                load: "70-75% 1RM equivalent",
-                                rest: "90 seconds",
-                                primaryMuscle: "🎯 Lats (All Fibers)",
-                                secondaryMuscles: ["Rhomboids", "Biceps (Long Head)"],
-                                why: "Unilateral training, extended ROM, core stabilization"
-                            },
-                            {
-                                name: "Barbell Shrugs",
-                                tier: "ISOLATION",
-                                sets: 4,
-                                reps: "10-12",
-                                load: "Heavy (80-90% 1RM)",
-                                rest: "2 minutes",
-                                primaryMuscle: "⛰️ Traps (Upper Fibers)",
-                                secondaryMuscles: ["Traps (Middle Fibers)"],
-                                why: "Highest trap activation, allows heavy loading"
-                            },
-                            {
-                                name: "Reverse Flyes (Cable)",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "60-70% 1RM equivalent",
-                                rest: "90 seconds",
-                                primaryMuscle: "🔙 Rear Delts (All Fibers)",
-                                secondaryMuscles: ["Mid Traps", "Rhomboids"],
-                                why: "Optimal rear delt isolation, shoulder health"
-                            },
-                            {
-                                name: "Barbell Curls",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "8-10",
-                                load: "75-80% 1RM",
-                                rest: "2 minutes",
-                                primaryMuscle: "💪 Biceps (Both Heads)",
-                                secondaryMuscles: ["Forearms (Flexors)"],
-                                why: "Highest bicep activation, heaviest loading"
-                            },
-                            {
-                                name: "Hammer Curls (Dumbbell)",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "70-75% 1RM equivalent",
-                                rest: "90 seconds",
-                                primaryMuscle: "💪 Brachialis",
-                                secondaryMuscles: ["Biceps (Long Head)", "Forearms (Flexors)"],
-                                why: "Brachialis and brachioradialis development"
-                            },
-                            {
-                                name: "Cable Curls",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "65-70% 1RM equivalent",
-                                rest: "90 seconds",
-                                primaryMuscle: "💪 Biceps (Short Head)",
-                                secondaryMuscles: ["Biceps (Long Head)"],
-                                why: "Constant tension, peak contraction"
-                            }
-                        ]
-                    },
-                    wednesday: {
-                        title: "LEGS A - Quads, Hamstrings, Glutes, Calves",
-                        duration: "85-100 minutes",
-                        focus: "Lower Body Power",
-                        muscles: "🦵 Quads, 🔥 Hamstrings, 🍑 Glutes, 🦶 Calves",
-                        exercises: [
-                            {
-                                name: "Back Squats (Full ROM)",
-                                tier: "TIER 1 COMPOUND KING",
-                                sets: 5,
-                                reps: "6-8",
-                                load: "75-85% 1RM",
-                                rest: "4 minutes",
-                                primaryMuscle: "🦵 Quads (All Heads)",
-                                secondaryMuscles: ["Glutes (Maximus)", "Hamstrings", "Core"],
-                                why: "Highest quad activation (74% MVIC), exceptional glute development. Full ROM critical"
-                            },
-                            {
-                                name: "Romanian Deadlifts",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "8-10",
-                                load: "70-80% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🔥 Hamstrings (All Fibers)",
-                                secondaryMuscles: ["Glutes (Maximus)", "Lower Back (Erectors)"],
-                                why: "Superior hamstring and glute activation, hip hinge pattern"
-                            },
-                            {
-                                name: "Bulgarian Split Squats",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "10-12 each leg",
-                                load: "Bodyweight + dumbbells",
-                                rest: "2 minutes",
-                                primaryMuscle: "🦵 Quads (Vastus Medialis)",
-                                secondaryMuscles: ["Glutes (Maximus)", "Quads (Rectus Femoris)"],
-                                why: "Unilateral strength, stability, quad/glute activation"
-                            },
-                            {
-                                name: "Walking Lunges",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "12-15 each leg",
-                                load: "Bodyweight + dumbbells",
-                                rest: "2 minutes",
-                                primaryMuscle: "🍑 Glutes (Maximus)",
-                                secondaryMuscles: ["Quads (All Heads)", "Hamstrings (Biceps Femoris)"],
-                                why: "Functional movement, glute activation"
-                            },
-                            {
-                                name: "Leg Press",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "80-90% 1RM equivalent",
-                                rest: "2 minutes",
-                                primaryMuscle: "🦵 Quads (Vastus Lateralis)",
-                                secondaryMuscles: ["Quads (Vastus Medialis)", "Glutes (Maximus)"],
-                                why: "High loading capacity, quad emphasis with high foot placement"
-                            },
-                            {
-                                name: "Leg Curls (Lying)",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "70-80% 1RM",
-                                rest: "90 seconds",
-                                primaryMuscle: "🔥 Hamstrings (Biceps Femoris)",
-                                secondaryMuscles: ["Hamstrings (Semitendinosus)"],
-                                why: "Direct hamstring isolation"
-                            },
-                            {
-                                name: "Leg Extensions",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "70-80% 1RM",
-                                rest: "90 seconds",
-                                primaryMuscle: "🦵 Quads (Rectus Femoris)",
-                                secondaryMuscles: ["Quads (Vastus Medialis)"],
-                                why: "Quad isolation, pre-exhaust method"
-                            },
-                            {
-                                name: "Standing Calf Raises",
-                                tier: "ISOLATION",
-                                sets: 4,
-                                reps: "15-20",
-                                load: "Heavy resistance",
-                                rest: "2 minutes",
-                                primaryMuscle: "🦶 Calves (Gastrocnemius)",
-                                secondaryMuscles: ["Soleus (Deep Fibers)"],
-                                why: "Gastrocnemius emphasis"
-                            },
-                            {
-                                name: "Seated Calf Raises",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "15-20",
-                                load: "Moderate to heavy",
-                                rest: "90 seconds",
-                                primaryMuscle: "🦶 Soleus (All Fibers)",
-                                secondaryMuscles: ["Calves (Deep Muscles)"],
-                                why: "Soleus emphasis"
-                            }
-                        ]
-                    },
-                    thursday: {
-                        title: "PUSH B + Cardio - Chest, Shoulders, Triceps, Forearms",
-                        duration: "90-105 minutes",
-                        focus: "Upper Body Push Volume + Recovery Cardio",
-                        muscles: "💪 Chest, 🔥 Shoulders, 💥 Triceps, ✋ Forearms, ❤️ Cardio",
-                        exercises: [
-                            {
-                                name: "Incline Barbell Press (30°)",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "6-8",
-                                load: "75-85% 1RM",
-                                rest: "4 minutes",
-                                primaryMuscle: "💪 Chest (Upper Fibers)",
-                                secondaryMuscles: ["Front Delts (Clavicular Head)", "Triceps (Long Head)"],
-                                why: "Optimal upper chest development angle"
-                            },
-                            {
-                                name: "Dumbbell Bench Press (Flat)",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "8-10",
-                                load: "70-80% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "💪 Chest (Middle Fibers)",
-                                secondaryMuscles: ["Triceps (Lateral Head)", "Front Delts"],
-                                why: "Unilateral training, deeper stretch"
-                            },
-                            {
-                                name: "15° Decline Dumbbell Press",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "70-75% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "💪 Chest (Lower Fibers)",
-                                secondaryMuscles: ["Triceps (Medial Head)", "Front Delts"],
-                                why: "Research shows optimal lower chest activation at 15° decline"
-                            },
-                            {
-                                name: "Cable Flyes (High to Low)",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "60-70% 1RM equivalent",
-                                rest: "90 seconds",
-                                primaryMuscle: "💪 Chest (Lower Fibers)",
-                                secondaryMuscles: ["Chest (Outer Fibers)"],
-                                why: "Lower chest isolation with constant tension"
-                            },
-                            {
-                                name: "Arnold Press",
-                                tier: "COMPOUND",
-                                sets: 4,
-                                reps: "8-10",
-                                load: "65-75% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🔥 Shoulders (All Heads)",
-                                secondaryMuscles: ["Triceps (Long Head)", "Core (Stabilizers)"],
-                                why: "Multi-planar shoulder movement, full delt activation"
-                            },
-                            {
-                                name: "Lateral Raise Machine",
-                                tier: "ISOLATION",
-                                sets: 4,
-                                reps: "12-15",
-                                load: "Moderate resistance",
-                                rest: "90 seconds",
-                                primaryMuscle: "🔥 Shoulders (Medial Head)",
-                                secondaryMuscles: ["Shoulders (Posterior Head)"],
-                                why: "Consistent resistance curve, lateral delt focus"
-                            },
-                            {
-                                name: "Face Pulls",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "15-20",
-                                load: "Light to moderate",
-                                rest: "90 seconds",
-                                primaryMuscle: "🔙 Rear Delts (All Fibers)",
-                                secondaryMuscles: ["Mid Traps", "Rhomboids"],
-                                why: "Rear delt health, posture correction"
-                            },
-                            {
-                                name: "Skull Crushers (EZ-Bar)",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "8-10",
-                                load: "65-75% 1RM",
-                                rest: "2 minutes",
-                                primaryMuscle: "💥 Triceps (Long Head)",
-                                secondaryMuscles: ["Triceps (Lateral Head)"],
-                                why: "Tricep long head emphasis, controlled eccentric"
-                            },
-                            {
-                                name: "Cable Tricep Pushdowns",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "70-80% 1RM",
-                                rest: "90 seconds",
-                                primaryMuscle: "💥 Triceps (Lateral Head)",
-                                secondaryMuscles: ["Triceps (Medial Head)"],
-                                why: "Consistent tension, peak contraction"
-                            },
-                            {
-                                name: "Wrist Curls",
-                                tier: "FOREARM ISOLATION",
-                                sets: 3,
-                                reps: "15-20",
-                                load: "Light to moderate",
-                                rest: "60 seconds",
-                                primaryMuscle: "✋ Forearms (Flexors)",
-                                secondaryMuscles: ["Wrists (Flexor Muscles)"],
-                                why: "Forearm strength for coding grip"
-                            },
-                            {
-                                name: "Reverse Wrist Curls",
-                                tier: "FOREARM ISOLATION",
-                                sets: 3,
-                                reps: "15-20",
-                                load: "Light to moderate",
-                                rest: "60 seconds",
-                                primaryMuscle: "✋ Forearms (Extensors)",
-                                secondaryMuscles: ["Wrists (Extensor Muscles)"],
-                                why: "Balanced forearm development"
-                            },
-                            {
-                                name: "Farmer's Walks",
-                                tier: "FOREARM COMPOUND",
-                                sets: 3,
-                                reps: "45 seconds",
-                                load: "Heavy dumbbells",
-                                rest: "90 seconds",
-                                primaryMuscle: "✋ Forearms (All Muscles)",
-                                secondaryMuscles: ["Traps", "Core", "Legs"],
-                                why: "Functional grip strength, full body stability"
-                            },
-                            {
-                                name: "Light Cardio - Treadmill Walk",
-                                tier: "RECOVERY CARDIO",
-                                sets: 1,
-                                reps: "20 minutes",
-                                load: "3.5-4.0 mph",
-                                rest: "N/A",
-                                primaryMuscle: "❤️ Cardiovascular System",
-                                secondaryMuscles: ["Lower Body Endurance"],
-                                why: "Recovery cardio enhances blood flow and cognitive function"
-                            }
-                        ]
-                    },
-                    friday: {
-                        title: "PULL B + Cardio - Back, Biceps, Traps, Neck",
-                        duration: "90-105 minutes",
-                        focus: "Upper Body Pull Volume + Neck Training",
-                        muscles: "🎯 Back, 💪 Biceps, ⛰️ Traps, 🎯 Neck, ❤️ Cardio",
-                        exercises: [
-                            {
-                                name: "Wide-Grip Lat Pulldowns",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "8-10",
-                                load: "75-85% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🎯 Lats (Upper Fibers)",
-                                secondaryMuscles: ["Lats (Outer Fibers)", "Biceps"],
-                                why: "Lat width emphasis, controlled movement"
-                            },
-                            {
-                                name: "Cable Rows (Narrow Grip)",
-                                tier: "COMPOUND",
-                                sets: 4,
-                                reps: "10-12",
-                                load: "70-80% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🎯 Lats (Middle Fibers)",
-                                secondaryMuscles: ["Rhomboids", "Mid Traps"],
-                                why: "Mid-back thickness, rhomboid activation"
-                            },
-                            {
-                                name: "Chest-Supported Incline Rows",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "70-75% 1RM",
-                                rest: "3 minutes",
-                                primaryMuscle: "🎯 Mid Traps",
-                                secondaryMuscles: ["Rhomboids", "Rear Delts"],
-                                why: "Eliminates momentum, pure muscle activation"
-                            },
-                            {
-                                name: "Hyperextensions",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "Bodyweight + weight",
-                                rest: "2 minutes",
-                                primaryMuscle: "🎯 Lower Back (Erectors)",
-                                secondaryMuscles: ["Glutes (Maximus)", "Hamstrings"],
-                                why: "Lower back strength, posture support"
-                            },
-                            {
-                                name: "Dumbbell Shrugs",
-                                tier: "TRAP ISOLATION",
-                                sets: 4,
-                                reps: "12-15",
-                                load: "Heavy dumbbells",
-                                rest: "2 minutes",
-                                primaryMuscle: "⛰️ Traps (Upper Fibers)",
-                                secondaryMuscles: ["Levator Scapulae"],
-                                why: "Better ROM than barbell, trap development"
-                            },
-                            {
-                                name: "Cable Shrugs",
-                                tier: "TRAP ISOLATION",
-                                sets: 3,
-                                reps: "15-20",
-                                load: "Moderate resistance",
-                                rest: "90 seconds",
-                                primaryMuscle: "⛰️ Traps (Middle Fibers)",
-                                secondaryMuscles: ["Upper Traps"],
-                                why: "Constant tension, peak contraction"
-                            },
-                            {
-                                name: "Upright Rows (Wide Grip)",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "Moderate weight",
-                                rest: "2 minutes",
-                                primaryMuscle: "⛰️ Traps (Upper Fibers)",
-                                secondaryMuscles: ["Shoulders (Medial Head)"],
-                                why: "Upper trap and medial delt activation"
-                            },
-                            {
-                                name: "Dumbbell Curls (Alternating)",
-                                tier: "ISOLATION",
-                                sets: 4,
-                                reps: "10-12 each arm",
-                                load: "70-80% 1RM",
-                                rest: "2 minutes",
-                                primaryMuscle: "💪 Biceps (Long Head)",
-                                secondaryMuscles: ["Biceps (Short Head)"],
-                                why: "Unilateral bicep development, mind-muscle connection"
-                            },
-                            {
-                                name: "Preacher Curls",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "65-75% 1RM",
-                                rest: "90 seconds",
-                                primaryMuscle: "💪 Biceps (Short Head)",
-                                secondaryMuscles: ["Brachialis"],
-                                why: "Bicep peak development, controlled ROM"
-                            },
-                            {
-                                name: "Cable Hammer Curls",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "Moderate resistance",
-                                rest: "90 seconds",
-                                primaryMuscle: "💪 Brachialis",
-                                secondaryMuscles: ["Biceps (Long Head)", "Forearms"],
-                                why: "Brachialis emphasis, constant tension"
-                            },
-                            {
-                                name: "Neck Curls (Forward)",
-                                tier: "NECK ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "Light resistance plate",
-                                rest: "60 seconds",
-                                primaryMuscle: "🎯 Neck (Flexors)",
-                                secondaryMuscles: ["Deep Neck Muscles"],
-                                why: "Forward head posture correction for coders"
-                            },
-                            {
-                                name: "Neck Extensions",
-                                tier: "NECK ISOLATION",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "Light resistance",
-                                rest: "60 seconds",
-                                primaryMuscle: "🎯 Neck (Extensors)",
-                                secondaryMuscles: ["Cervical Erectors"],
-                                why: "Posterior neck strength, posture balance"
-                            },
-                            {
-                                name: "Neck Side Bends",
-                                tier: "NECK ISOLATION",
-                                sets: 3,
-                                reps: "10-12 each side",
-                                load: "Light resistance",
-                                rest: "60 seconds",
-                                primaryMuscle: "🎯 Neck (Lateral Flexors)",
-                                secondaryMuscles: ["Sternocleidomastoid"],
-                                why: "Lateral neck strength, complete development"
-                            },
-                            {
-                                name: "Light Cardio - Stationary Bike",
-                                tier: "RECOVERY CARDIO",
-                                sets: 1,
-                                reps: "20 minutes",
-                                load: "Moderate pace",
-                                rest: "N/A",
-                                primaryMuscle: "❤️ Cardiovascular System",
-                                secondaryMuscles: ["Brain Blood Flow"],
-                                why: "Recovery cardio enhances blood flow to brain for coding"
-                            }
-                        ]
-                    },
-                    saturday: {
-                        title: "LEGS B + Cardio - Quads, Hamstrings, Glutes, Calves",
-                        duration: "90-105 minutes",
-                        focus: "Lower Body Volume + Deadlift Specialization",
-                        muscles: "🦵 Quads, 🔥 Hamstrings, 🍑 Glutes, 🦶 Calves, ❤️ Cardio",
-                        exercises: [
-                            {
-                                name: "Front Squats",
-                                tier: "TIER 1 COMPOUND",
-                                sets: 4,
-                                reps: "8-10",
-                                load: "70-80% back squat weight",
-                                rest: "4 minutes",
-                                primaryMuscle: "🦵 Quads (Rectus Femoris)",
-                                secondaryMuscles: ["Quads (Vastus Medialis)", "Core", "Glutes"],
-                                why: "Higher quad activation than back squats, core strength"
-                            },
-                            {
-                                name: "Stiff-Leg Deadlifts",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "10-12",
-                                load: "60-70% conventional deadlift",
-                                rest: "3 minutes",
-                                primaryMuscle: "🔥 Hamstrings (All Fibers)",
-                                secondaryMuscles: ["Glutes (Maximus)", "Lower Back"],
-                                why: "Hamstring isolation, eccentric emphasis"
-                            },
-                            {
-                                name: "Step-ups (High Platform)",
-                                tier: "RESEARCH WINNER",
-                                sets: 3,
-                                reps: "10-12 each leg",
-                                load: "Bodyweight + dumbbells",
-                                rest: "2 minutes",
-                                primaryMuscle: "🍑 Glutes (Maximus)",
-                                secondaryMuscles: ["Glutes (Medius)", "Quads"],
-                                why: "RESEARCH: Highest glute activation (>60% MVIC)"
-                            },
-                            {
-                                name: "Goblet Squats",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "12-15",
-                                load: "Heavy dumbbell",
-                                rest: "2 minutes",
-                                primaryMuscle: "🦵 Quads (All Heads)",
-                                secondaryMuscles: ["Glutes (Maximus)", "Core (All Muscles)"],
-                                why: "Quad emphasis, mobility improvement"
-                            },
-                            {
-                                name: "Single-Leg Romanian Deadlifts",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "8-10 each leg",
-                                load: "Moderate dumbbells",
-                                rest: "2 minutes",
-                                primaryMuscle: "🔥 Hamstrings (Unilateral)",
-                                secondaryMuscles: ["Glutes (Stabilizers)", "Core"],
-                                why: "Unilateral hamstring/glute strength, balance"
-                            },
-                            {
-                                name: "Leg Press (High Feet Position)",
-                                tier: "COMPOUND",
-                                sets: 3,
-                                reps: "15-20",
-                                load: "Moderate to heavy",
-                                rest: "2 minutes",
-                                primaryMuscle: "🍑 Glutes (Maximus)",
-                                secondaryMuscles: ["Hamstrings (Upper Fibers)"],
-                                why: "Glute emphasis with high foot placement"
-                            },
-                            {
-                                name: "Calf Press (Leg Press Machine)",
-                                tier: "ISOLATION",
-                                sets: 4,
-                                reps: "15-20",
-                                load: "Heavy resistance",
-                                rest: "90 seconds",
-                                primaryMuscle: "🦶 Calves (Gastrocnemius)",
-                                secondaryMuscles: ["Soleus"],
-                                why: "Heavy loading capacity, full ROM"
-                            },
-                            {
-                                name: "Single-Leg Calf Raises",
-                                tier: "ISOLATION",
-                                sets: 3,
-                                reps: "12-15 each leg",
-                                load: "Bodyweight",
-                                rest: "60 seconds",
-                                primaryMuscle: "🦶 Calves (Unilateral)",
-                                secondaryMuscles: ["Stabilizer Muscles"],
-                                why: "Unilateral calf development, balance"
-                            },
-                            {
-                                name: "Light Cardio - Treadmill Walk",
-                                tier: "RECOVERY CARDIO",
-                                sets: 1,
-                                reps: "15 minutes",
-                                load: "Easy pace",
-                                rest: "N/A",
-                                primaryMuscle: "❤️ Cardiovascular System",
-                                secondaryMuscles: ["Lower Body Blood Flow"],
-                                why: "Post-leg day recovery cardio"
-                            }
-                        ]
-                    },
-                    sunday: {
-                        title: "Active Recovery + Core + Light Cardio",
-                        duration: "45-60 minutes",
-                        focus: "Recovery, Mobility, Core Strength",
-                        muscles: "⚡ Core, 🤸 Mobility, ❤️ Cardio",
-                        exercises: [
-                            {
-                                name: "Dynamic Full Body Stretching",
-                                tier: "MOBILITY ESSENTIAL",
-                                sets: 1,
-                                reps: "15 minutes",
-                                load: "All major muscle groups",
-                                rest: "N/A",
-                                primaryMuscle: "🤸 All Muscle Groups",
-                                secondaryMuscles: ["Joint Mobility"],
-                                why: "Mobility restoration, circulation enhancement"
-                            },
-                            {
-                                name: "Foam Rolling",
-                                tier: "RECOVERY TOOL",
-                                sets: 1,
-                                reps: "10 minutes",
-                                load: "Legs, back, shoulders",
-                                rest: "N/A",
-                                primaryMuscle: "🤸 Fascia",
-                                secondaryMuscles: ["All Major Muscles"],
-                                why: "Myofascial release, recovery acceleration"
-                            },
-                            {
-                                name: "Hanging Knee Raises",
-                                tier: "CORE KING",
-                                sets: 4,
-                                reps: "12-15",
-                                load: "Bodyweight",
-                                rest: "90 seconds",
-                                primaryMuscle: "⚡ Core (Rectus Abdominis)",
-                                secondaryMuscles: ["Hip Flexors"],
-                                why: "Highest rectus abdominis activation"
-                            },
-                            {
-                                name: "Bicycle Crunches",
-                                tier: "CORE ISOLATION",
-                                sets: 4,
-                                reps: "20-30",
-                                load: "Bodyweight",
-                                rest: "60 seconds",
-                                primaryMuscle: "⚡ Obliques (External)",
-                                secondaryMuscles: ["Obliques (Internal)", "Core"],
-                                why: "Oblique activation, rotational strength"
-                            },
-                            {
-                                name: "Dead Bug",
-                                tier: "CORE STABILITY",
-                                sets: 3,
-                                reps: "12-15 each side",
-                                load: "Bodyweight",
-                                rest: "60 seconds",
-                                primaryMuscle: "⚡ Core (Deep Stabilizers)",
-                                secondaryMuscles: ["Transverse Abdominis"],
-                                why: "Core stability, anti-extension strength"
-                            },
-                            {
-                                name: "Side Planks",
-                                tier: "CORE STABILITY",
-                                sets: 3,
-                                reps: "30-45 seconds each side",
-                                load: "Bodyweight",
-                                rest: "60 seconds",
-                                primaryMuscle: "⚡ Obliques (Lateral)",
-                                secondaryMuscles: ["Core (Stabilizers)", "Shoulders"],
-                                why: "Lateral core strength, spine stability"
-                            },
-                            {
-                                name: "Mountain Climbers",
-                                tier: "CORE DYNAMIC",
-                                sets: 3,
-                                reps: "30 seconds",
-                                load: "Bodyweight",
-                                rest: "60 seconds",
-                                primaryMuscle: "⚡ Core (Dynamic)",
-                                secondaryMuscles: ["Hip Flexors", "Cardiovascular"],
-                                why: "Dynamic core strength, cardio element"
-                            },
-                            {
-                                name: "Active Recovery Cardio - Walk/Light Jog",
-                                tier: "RECOVERY CARDIO",
-                                sets: 1,
-                                reps: "25-30 minutes",
-                                load: "60-70% max HR",
-                                rest: "N/A",
-                                primaryMuscle: "❤️ Cardiovascular System",
-                                secondaryMuscles: ["Full Body Circulation"],
-                                why: "Active recovery, fat oxidation, cardiovascular health"
-                            }
-                        ]
-                    }
-                };
+          // Updated sound frequencies for better tap experience
+          this.sounds = {
+            tap: { frequency: 1150, duration: 0.06, type: "square" },
+            success: { frequency: 600, duration: 0.3, type: "sine" },
+            complete: { frequency: 800, duration: 0.4, type: "sine" },
+            timer: { frequency: 1000, duration: 0.2, type: "sine" },
+          };
 
-                this.currentDay = 'monday';
-                this.progress = this.loadProgress();
-                this.timerInterval = null;
-                this.timerDuration = 180;
-                this.timerRemaining = 180;
+          // Complete workout data for all 7 days
+          this.workoutData = {
+            monday: {
+              title: "PUSH A - Chest, Shoulders, Triceps",
+              duration: "75-90 minutes",
+              focus: "Upper Body Push Muscles",
+              muscles: "💪 Chest, 🔥 Shoulders, 💥 Triceps",
+              exercises: [
+                {
+                  name: "Barbell Bench Press",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "6-8",
+                  load: "75-85% 1RM",
+                  rest: "4 minutes",
+                  primaryMuscle: "💪 Chest (All Fibers)",
+                  secondaryMuscles: [
+                    "Triceps (Lateral Head)",
+                    "Front Delts (Anterior Fibers)",
+                  ],
+                  why: "EMG studies show highest overall chest activation. Allows heaviest loads for mechanical tension",
+                },
+                {
+                  name: "Incline Dumbbell Press",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "8-10",
+                  load: "70-80% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "💪 Chest (Upper Fibers)",
+                  secondaryMuscles: [
+                    "Front Delts (Clavicular Head)",
+                    "Triceps (Long Head)",
+                  ],
+                  why: "Superior upper chest activation compared to flat bench. Unilateral training prevents imbalances",
+                },
+                {
+                  name: "Weighted Dips",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 3,
+                  reps: "8-12",
+                  load: "Bodyweight + weight",
+                  rest: "3 minutes",
+                  primaryMuscle: "💪 Chest (Lower Fibers)",
+                  secondaryMuscles: [
+                    "Triceps (All Heads)",
+                    "Front Delts (Sternal Head)",
+                  ],
+                  why: "Exceptional lower chest and tricep activation. Full ROM stretch",
+                },
+                {
+                  name: "Cable Crossover (Mid-Level)",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "60-70% 1RM equivalent",
+                  rest: "90 seconds",
+                  primaryMuscle: "💪 Chest (Middle Fibers)",
+                  secondaryMuscles: ["Chest (Inner Fibers)"],
+                  why: "Optimal middle chest isolation, constant tension throughout ROM",
+                },
+                {
+                  name: "Dumbbell Shoulder Press",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "8-10",
+                  load: "70-80% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🔥 Shoulders (Anterior Head)",
+                  secondaryMuscles: [
+                    "Shoulders (Medial Head)",
+                    "Triceps (Long Head)",
+                  ],
+                  why: "Highest EMG activation for front delts, superior to barbell variations",
+                },
+                {
+                  name: "Cable Y-Raises (Incline)",
+                  tier: "RESEARCH WINNER",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "Moderate weight",
+                  rest: "90 seconds",
+                  primaryMuscle: "🔥 Shoulders (Medial Head)",
+                  secondaryMuscles: ["Shoulders (Anterior Head)"],
+                  why: "NEW RESEARCH: Highest combined front and lateral delt activation",
+                },
+                {
+                  name: "Strict Dumbbell Lateral Raises",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "Focus on form",
+                  rest: "90 seconds",
+                  primaryMuscle: "🔥 Shoulders (Medial Head)",
+                  secondaryMuscles: ["Shoulders (Posterior Head)"],
+                  why: "Second-highest lateral delt activation when performed with strict form",
+                },
+                {
+                  name: "Close-Grip Bench Press",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "8-10",
+                  load: "70-80% regular bench",
+                  rest: "3 minutes",
+                  primaryMuscle: "💥 Triceps (All Heads)",
+                  secondaryMuscles: [
+                    "Chest (Inner Fibers)",
+                    "Front Delts (Anterior Fibers)",
+                  ],
+                  why: "Best compound tricep movement, allows heavy loading",
+                },
+                {
+                  name: "Overhead Tricep Extension (Dumbbell)",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "65-75% 1RM equivalent",
+                  rest: "90 seconds",
+                  primaryMuscle: "💥 Triceps (Long Head)",
+                  secondaryMuscles: ["Triceps (Medial Head)"],
+                  why: "Optimal stretch position for tricep long head",
+                },
+              ],
+            },
+            tuesday: {
+              title: "PULL A - Back, Biceps, Rear Delts",
+              duration: "80-90 minutes",
+              focus: "Upper Body Pull Muscles",
+              muscles: "🎯 Back, 💪 Biceps, 🔙 Rear Delts",
+              exercises: [
+                {
+                  name: "Pull-ups/Weighted Pull-ups",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "6-10",
+                  load: "Bodyweight + weight",
+                  rest: "4 minutes",
+                  primaryMuscle: "🎯 Lats (All Fibers)",
+                  secondaryMuscles: [
+                    "Rhomboids",
+                    "Biceps (Long Head)",
+                    "Rear Delts",
+                  ],
+                  why: "Highest lat activation, superior functional movement",
+                },
+                {
+                  name: "Barbell Bent-Over Rows",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "6-8",
+                  load: "75-85% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🎯 Lats (Middle Fibers)",
+                  secondaryMuscles: [
+                    "Rhomboids",
+                    "Mid Traps",
+                    "Biceps (Both Heads)",
+                  ],
+                  why: "Exceptional mid-back and lat development, heavy loading capacity",
+                },
+                {
+                  name: "T-Bar Rows",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 3,
+                  reps: "8-10",
+                  load: "70-80% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🎯 Lats (Lower Fibers)",
+                  secondaryMuscles: ["Rhomboids", "Mid Traps", "Rear Delts"],
+                  why: "Optimal grip positioning, reduced lower back stress",
+                },
+                {
+                  name: "Wide-Grip Cable Rows",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "70-75% 1RM equivalent",
+                  rest: "2 minutes",
+                  primaryMuscle: "🎯 Lats (Upper Fibers)",
+                  secondaryMuscles: ["Rhomboids", "Mid Traps", "Rear Delts"],
+                  why: "Mid-back emphasis, constant tension",
+                },
+                {
+                  name: "Single-Arm Dumbbell Rows",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "10-12 each arm",
+                  load: "70-75% 1RM equivalent",
+                  rest: "90 seconds",
+                  primaryMuscle: "🎯 Lats (All Fibers)",
+                  secondaryMuscles: ["Rhomboids", "Biceps (Long Head)"],
+                  why: "Unilateral training, extended ROM, core stabilization",
+                },
+                {
+                  name: "Barbell Shrugs",
+                  tier: "ISOLATION",
+                  sets: 4,
+                  reps: "10-12",
+                  load: "Heavy (80-90% 1RM)",
+                  rest: "2 minutes",
+                  primaryMuscle: "⛰️ Traps (Upper Fibers)",
+                  secondaryMuscles: ["Traps (Middle Fibers)"],
+                  why: "Highest trap activation, allows heavy loading",
+                },
+                {
+                  name: "Reverse Flyes (Cable)",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "60-70% 1RM equivalent",
+                  rest: "90 seconds",
+                  primaryMuscle: "🔙 Rear Delts (All Fibers)",
+                  secondaryMuscles: ["Mid Traps", "Rhomboids"],
+                  why: "Optimal rear delt isolation, shoulder health",
+                },
+                {
+                  name: "Barbell Curls",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "8-10",
+                  load: "75-80% 1RM",
+                  rest: "2 minutes",
+                  primaryMuscle: "💪 Biceps (Both Heads)",
+                  secondaryMuscles: ["Forearms (Flexors)"],
+                  why: "Highest bicep activation, heaviest loading",
+                },
+                {
+                  name: "Hammer Curls (Dumbbell)",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "70-75% 1RM equivalent",
+                  rest: "90 seconds",
+                  primaryMuscle: "💪 Brachialis",
+                  secondaryMuscles: [
+                    "Biceps (Long Head)",
+                    "Forearms (Flexors)",
+                  ],
+                  why: "Brachialis and brachioradialis development",
+                },
+                {
+                  name: "Cable Curls",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "65-70% 1RM equivalent",
+                  rest: "90 seconds",
+                  primaryMuscle: "💪 Biceps (Short Head)",
+                  secondaryMuscles: ["Biceps (Long Head)"],
+                  why: "Constant tension, peak contraction",
+                },
+              ],
+            },
+            wednesday: {
+              title: "LEGS A - Quads, Hamstrings, Glutes, Calves",
+              duration: "85-100 minutes",
+              focus: "Lower Body Power",
+              muscles: "🦵 Quads, 🔥 Hamstrings, 🍑 Glutes, 🦶 Calves",
+              exercises: [
+                {
+                  name: "Back Squats (Full ROM)",
+                  tier: "TIER 1 COMPOUND KING",
+                  sets: 5,
+                  reps: "6-8",
+                  load: "75-85% 1RM",
+                  rest: "4 minutes",
+                  primaryMuscle: "🦵 Quads (All Heads)",
+                  secondaryMuscles: ["Glutes (Maximus)", "Hamstrings", "Core"],
+                  why: "Highest quad activation (74% MVIC), exceptional glute development. Full ROM critical",
+                },
+                {
+                  name: "Romanian Deadlifts",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "8-10",
+                  load: "70-80% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🔥 Hamstrings (All Fibers)",
+                  secondaryMuscles: [
+                    "Glutes (Maximus)",
+                    "Lower Back (Erectors)",
+                  ],
+                  why: "Superior hamstring and glute activation, hip hinge pattern",
+                },
+                {
+                  name: "Bulgarian Split Squats",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "10-12 each leg",
+                  load: "Bodyweight + dumbbells",
+                  rest: "2 minutes",
+                  primaryMuscle: "🦵 Quads (Vastus Medialis)",
+                  secondaryMuscles: [
+                    "Glutes (Maximus)",
+                    "Quads (Rectus Femoris)",
+                  ],
+                  why: "Unilateral strength, stability, quad/glute activation",
+                },
+                {
+                  name: "Walking Lunges",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "12-15 each leg",
+                  load: "Bodyweight + dumbbells",
+                  rest: "2 minutes",
+                  primaryMuscle: "🍑 Glutes (Maximus)",
+                  secondaryMuscles: [
+                    "Quads (All Heads)",
+                    "Hamstrings (Biceps Femoris)",
+                  ],
+                  why: "Functional movement, glute activation",
+                },
+                {
+                  name: "Leg Press",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "80-90% 1RM equivalent",
+                  rest: "2 minutes",
+                  primaryMuscle: "🦵 Quads (Vastus Lateralis)",
+                  secondaryMuscles: [
+                    "Quads (Vastus Medialis)",
+                    "Glutes (Maximus)",
+                  ],
+                  why: "High loading capacity, quad emphasis with high foot placement",
+                },
+                {
+                  name: "Leg Curls (Lying)",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "70-80% 1RM",
+                  rest: "90 seconds",
+                  primaryMuscle: "🔥 Hamstrings (Biceps Femoris)",
+                  secondaryMuscles: ["Hamstrings (Semitendinosus)"],
+                  why: "Direct hamstring isolation",
+                },
+                {
+                  name: "Leg Extensions",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "70-80% 1RM",
+                  rest: "90 seconds",
+                  primaryMuscle: "🦵 Quads (Rectus Femoris)",
+                  secondaryMuscles: ["Quads (Vastus Medialis)"],
+                  why: "Quad isolation, pre-exhaust method",
+                },
+                {
+                  name: "Standing Calf Raises",
+                  tier: "ISOLATION",
+                  sets: 4,
+                  reps: "15-20",
+                  load: "Heavy resistance",
+                  rest: "2 minutes",
+                  primaryMuscle: "🦶 Calves (Gastrocnemius)",
+                  secondaryMuscles: ["Soleus (Deep Fibers)"],
+                  why: "Gastrocnemius emphasis",
+                },
+                {
+                  name: "Seated Calf Raises",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "15-20",
+                  load: "Moderate to heavy",
+                  rest: "90 seconds",
+                  primaryMuscle: "🦶 Soleus (All Fibers)",
+                  secondaryMuscles: ["Calves (Deep Muscles)"],
+                  why: "Soleus emphasis",
+                },
+              ],
+            },
+            thursday: {
+              title: "PUSH B + Cardio - Chest, Shoulders, Triceps, Forearms",
+              duration: "90-105 minutes",
+              focus: "Upper Body Push Volume + Recovery Cardio",
+              muscles:
+                "💪 Chest, 🔥 Shoulders, 💥 Triceps, ✋ Forearms, ❤️ Cardio",
+              exercises: [
+                {
+                  name: "Incline Barbell Press (30°)",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "6-8",
+                  load: "75-85% 1RM",
+                  rest: "4 minutes",
+                  primaryMuscle: "💪 Chest (Upper Fibers)",
+                  secondaryMuscles: [
+                    "Front Delts (Clavicular Head)",
+                    "Triceps (Long Head)",
+                  ],
+                  why: "Optimal upper chest development angle",
+                },
+                {
+                  name: "Dumbbell Bench Press (Flat)",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "8-10",
+                  load: "70-80% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "💪 Chest (Middle Fibers)",
+                  secondaryMuscles: ["Triceps (Lateral Head)", "Front Delts"],
+                  why: "Unilateral training, deeper stretch",
+                },
+                {
+                  name: "15° Decline Dumbbell Press",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "70-75% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "💪 Chest (Lower Fibers)",
+                  secondaryMuscles: ["Triceps (Medial Head)", "Front Delts"],
+                  why: "Research shows optimal lower chest activation at 15° decline",
+                },
+                {
+                  name: "Cable Flyes (High to Low)",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "60-70% 1RM equivalent",
+                  rest: "90 seconds",
+                  primaryMuscle: "💪 Chest (Lower Fibers)",
+                  secondaryMuscles: ["Chest (Outer Fibers)"],
+                  why: "Lower chest isolation with constant tension",
+                },
+                {
+                  name: "Arnold Press",
+                  tier: "COMPOUND",
+                  sets: 4,
+                  reps: "8-10",
+                  load: "65-75% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🔥 Shoulders (All Heads)",
+                  secondaryMuscles: [
+                    "Triceps (Long Head)",
+                    "Core (Stabilizers)",
+                  ],
+                  why: "Multi-planar shoulder movement, full delt activation",
+                },
+                {
+                  name: "Lateral Raise Machine",
+                  tier: "ISOLATION",
+                  sets: 4,
+                  reps: "12-15",
+                  load: "Moderate resistance",
+                  rest: "90 seconds",
+                  primaryMuscle: "🔥 Shoulders (Medial Head)",
+                  secondaryMuscles: ["Shoulders (Posterior Head)"],
+                  why: "Consistent resistance curve, lateral delt focus",
+                },
+                {
+                  name: "Face Pulls",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "15-20",
+                  load: "Light to moderate",
+                  rest: "90 seconds",
+                  primaryMuscle: "🔙 Rear Delts (All Fibers)",
+                  secondaryMuscles: ["Mid Traps", "Rhomboids"],
+                  why: "Rear delt health, posture correction",
+                },
+                {
+                  name: "Skull Crushers (EZ-Bar)",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "8-10",
+                  load: "65-75% 1RM",
+                  rest: "2 minutes",
+                  primaryMuscle: "💥 Triceps (Long Head)",
+                  secondaryMuscles: ["Triceps (Lateral Head)"],
+                  why: "Tricep long head emphasis, controlled eccentric",
+                },
+                {
+                  name: "Cable Tricep Pushdowns",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "70-80% 1RM",
+                  rest: "90 seconds",
+                  primaryMuscle: "💥 Triceps (Lateral Head)",
+                  secondaryMuscles: ["Triceps (Medial Head)"],
+                  why: "Consistent tension, peak contraction",
+                },
+                {
+                  name: "Wrist Curls",
+                  tier: "FOREARM ISOLATION",
+                  sets: 3,
+                  reps: "15-20",
+                  load: "Light to moderate",
+                  rest: "60 seconds",
+                  primaryMuscle: "✋ Forearms (Flexors)",
+                  secondaryMuscles: ["Wrists (Flexor Muscles)"],
+                  why: "Forearm strength for coding grip",
+                },
+                {
+                  name: "Reverse Wrist Curls",
+                  tier: "FOREARM ISOLATION",
+                  sets: 3,
+                  reps: "15-20",
+                  load: "Light to moderate",
+                  rest: "60 seconds",
+                  primaryMuscle: "✋ Forearms (Extensors)",
+                  secondaryMuscles: ["Wrists (Extensor Muscles)"],
+                  why: "Balanced forearm development",
+                },
+                {
+                  name: "Farmer's Walks",
+                  tier: "FOREARM COMPOUND",
+                  sets: 3,
+                  reps: "45 seconds",
+                  load: "Heavy dumbbells",
+                  rest: "90 seconds",
+                  primaryMuscle: "✋ Forearms (All Muscles)",
+                  secondaryMuscles: ["Traps", "Core", "Legs"],
+                  why: "Functional grip strength, full body stability",
+                },
+                {
+                  name: "Light Cardio - Treadmill Walk",
+                  tier: "RECOVERY CARDIO",
+                  sets: 1,
+                  reps: "20 minutes",
+                  load: "3.5-4.0 mph",
+                  rest: "N/A",
+                  primaryMuscle: "❤️ Cardiovascular System",
+                  secondaryMuscles: ["Lower Body Endurance"],
+                  why: "Recovery cardio enhances blood flow and cognitive function",
+                },
+              ],
+            },
+            friday: {
+              title: "PULL B + Cardio - Back, Biceps, Traps, Neck",
+              duration: "90-105 minutes",
+              focus: "Upper Body Pull Volume + Neck Training",
+              muscles: "🎯 Back, 💪 Biceps, ⛰️ Traps, 🎯 Neck, ❤️ Cardio",
+              exercises: [
+                {
+                  name: "Wide-Grip Lat Pulldowns",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "8-10",
+                  load: "75-85% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🎯 Lats (Upper Fibers)",
+                  secondaryMuscles: ["Lats (Outer Fibers)", "Biceps"],
+                  why: "Lat width emphasis, controlled movement",
+                },
+                {
+                  name: "Cable Rows (Narrow Grip)",
+                  tier: "COMPOUND",
+                  sets: 4,
+                  reps: "10-12",
+                  load: "70-80% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🎯 Lats (Middle Fibers)",
+                  secondaryMuscles: ["Rhomboids", "Mid Traps"],
+                  why: "Mid-back thickness, rhomboid activation",
+                },
+                {
+                  name: "Chest-Supported Incline Rows",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "70-75% 1RM",
+                  rest: "3 minutes",
+                  primaryMuscle: "🎯 Mid Traps",
+                  secondaryMuscles: ["Rhomboids", "Rear Delts"],
+                  why: "Eliminates momentum, pure muscle activation",
+                },
+                {
+                  name: "Hyperextensions",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "Bodyweight + weight",
+                  rest: "2 minutes",
+                  primaryMuscle: "🎯 Lower Back (Erectors)",
+                  secondaryMuscles: ["Glutes (Maximus)", "Hamstrings"],
+                  why: "Lower back strength, posture support",
+                },
+                {
+                  name: "Dumbbell Shrugs",
+                  tier: "TRAP ISOLATION",
+                  sets: 4,
+                  reps: "12-15",
+                  load: "Heavy dumbbells",
+                  rest: "2 minutes",
+                  primaryMuscle: "⛰️ Traps (Upper Fibers)",
+                  secondaryMuscles: ["Levator Scapulae"],
+                  why: "Better ROM than barbell, trap development",
+                },
+                {
+                  name: "Cable Shrugs",
+                  tier: "TRAP ISOLATION",
+                  sets: 3,
+                  reps: "15-20",
+                  load: "Moderate resistance",
+                  rest: "90 seconds",
+                  primaryMuscle: "⛰️ Traps (Middle Fibers)",
+                  secondaryMuscles: ["Upper Traps"],
+                  why: "Constant tension, peak contraction",
+                },
+                {
+                  name: "Upright Rows (Wide Grip)",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "Moderate weight",
+                  rest: "2 minutes",
+                  primaryMuscle: "⛰️ Traps (Upper Fibers)",
+                  secondaryMuscles: ["Shoulders (Medial Head)"],
+                  why: "Upper trap and medial delt activation",
+                },
+                {
+                  name: "Dumbbell Curls (Alternating)",
+                  tier: "ISOLATION",
+                  sets: 4,
+                  reps: "10-12 each arm",
+                  load: "70-80% 1RM",
+                  rest: "2 minutes",
+                  primaryMuscle: "💪 Biceps (Long Head)",
+                  secondaryMuscles: ["Biceps (Short Head)"],
+                  why: "Unilateral bicep development, mind-muscle connection",
+                },
+                {
+                  name: "Preacher Curls",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "65-75% 1RM",
+                  rest: "90 seconds",
+                  primaryMuscle: "💪 Biceps (Short Head)",
+                  secondaryMuscles: ["Brachialis"],
+                  why: "Bicep peak development, controlled ROM",
+                },
+                {
+                  name: "Cable Hammer Curls",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "Moderate resistance",
+                  rest: "90 seconds",
+                  primaryMuscle: "💪 Brachialis",
+                  secondaryMuscles: ["Biceps (Long Head)", "Forearms"],
+                  why: "Brachialis emphasis, constant tension",
+                },
+                {
+                  name: "Neck Curls (Forward)",
+                  tier: "NECK ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "Light resistance plate",
+                  rest: "60 seconds",
+                  primaryMuscle: "🎯 Neck (Flexors)",
+                  secondaryMuscles: ["Deep Neck Muscles"],
+                  why: "Forward head posture correction for coders",
+                },
+                {
+                  name: "Neck Extensions",
+                  tier: "NECK ISOLATION",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "Light resistance",
+                  rest: "60 seconds",
+                  primaryMuscle: "🎯 Neck (Extensors)",
+                  secondaryMuscles: ["Cervical Erectors"],
+                  why: "Posterior neck strength, posture balance",
+                },
+                {
+                  name: "Neck Side Bends",
+                  tier: "NECK ISOLATION",
+                  sets: 3,
+                  reps: "10-12 each side",
+                  load: "Light resistance",
+                  rest: "60 seconds",
+                  primaryMuscle: "🎯 Neck (Lateral Flexors)",
+                  secondaryMuscles: ["Sternocleidomastoid"],
+                  why: "Lateral neck strength, complete development",
+                },
+                {
+                  name: "Light Cardio - Stationary Bike",
+                  tier: "RECOVERY CARDIO",
+                  sets: 1,
+                  reps: "20 minutes",
+                  load: "Moderate pace",
+                  rest: "N/A",
+                  primaryMuscle: "❤️ Cardiovascular System",
+                  secondaryMuscles: ["Brain Blood Flow"],
+                  why: "Recovery cardio enhances blood flow to brain for coding",
+                },
+              ],
+            },
+            saturday: {
+              title: "LEGS B + Cardio - Quads, Hamstrings, Glutes, Calves",
+              duration: "90-105 minutes",
+              focus: "Lower Body Volume + Deadlift Specialization",
+              muscles:
+                "🦵 Quads, 🔥 Hamstrings, 🍑 Glutes, 🦶 Calves, ❤️ Cardio",
+              exercises: [
+                {
+                  name: "Front Squats",
+                  tier: "TIER 1 COMPOUND",
+                  sets: 4,
+                  reps: "8-10",
+                  load: "70-80% back squat weight",
+                  rest: "4 minutes",
+                  primaryMuscle: "🦵 Quads (Rectus Femoris)",
+                  secondaryMuscles: [
+                    "Quads (Vastus Medialis)",
+                    "Core",
+                    "Glutes",
+                  ],
+                  why: "Higher quad activation than back squats, core strength",
+                },
+                {
+                  name: "Stiff-Leg Deadlifts",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "10-12",
+                  load: "60-70% conventional deadlift",
+                  rest: "3 minutes",
+                  primaryMuscle: "🔥 Hamstrings (All Fibers)",
+                  secondaryMuscles: ["Glutes (Maximus)", "Lower Back"],
+                  why: "Hamstring isolation, eccentric emphasis",
+                },
+                {
+                  name: "Step-ups (High Platform)",
+                  tier: "RESEARCH WINNER",
+                  sets: 3,
+                  reps: "10-12 each leg",
+                  load: "Bodyweight + dumbbells",
+                  rest: "2 minutes",
+                  primaryMuscle: "🍑 Glutes (Maximus)",
+                  secondaryMuscles: ["Glutes (Medius)", "Quads"],
+                  why: "RESEARCH: Highest glute activation (>60% MVIC)",
+                },
+                {
+                  name: "Goblet Squats",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "12-15",
+                  load: "Heavy dumbbell",
+                  rest: "2 minutes",
+                  primaryMuscle: "🦵 Quads (All Heads)",
+                  secondaryMuscles: ["Glutes (Maximus)", "Core (All Muscles)"],
+                  why: "Quad emphasis, mobility improvement",
+                },
+                {
+                  name: "Single-Leg Romanian Deadlifts",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "8-10 each leg",
+                  load: "Moderate dumbbells",
+                  rest: "2 minutes",
+                  primaryMuscle: "🔥 Hamstrings (Unilateral)",
+                  secondaryMuscles: ["Glutes (Stabilizers)", "Core"],
+                  why: "Unilateral hamstring/glute strength, balance",
+                },
+                {
+                  name: "Leg Press (High Feet Position)",
+                  tier: "COMPOUND",
+                  sets: 3,
+                  reps: "15-20",
+                  load: "Moderate to heavy",
+                  rest: "2 minutes",
+                  primaryMuscle: "🍑 Glutes (Maximus)",
+                  secondaryMuscles: ["Hamstrings (Upper Fibers)"],
+                  why: "Glute emphasis with high foot placement",
+                },
+                {
+                  name: "Calf Press (Leg Press Machine)",
+                  tier: "ISOLATION",
+                  sets: 4,
+                  reps: "15-20",
+                  load: "Heavy resistance",
+                  rest: "90 seconds",
+                  primaryMuscle: "🦶 Calves (Gastrocnemius)",
+                  secondaryMuscles: ["Soleus"],
+                  why: "Heavy loading capacity, full ROM",
+                },
+                {
+                  name: "Single-Leg Calf Raises",
+                  tier: "ISOLATION",
+                  sets: 3,
+                  reps: "12-15 each leg",
+                  load: "Bodyweight",
+                  rest: "60 seconds",
+                  primaryMuscle: "🦶 Calves (Unilateral)",
+                  secondaryMuscles: ["Stabilizer Muscles"],
+                  why: "Unilateral calf development, balance",
+                },
+                {
+                  name: "Light Cardio - Treadmill Walk",
+                  tier: "RECOVERY CARDIO",
+                  sets: 1,
+                  reps: "15 minutes",
+                  load: "Easy pace",
+                  rest: "N/A",
+                  primaryMuscle: "❤️ Cardiovascular System",
+                  secondaryMuscles: ["Lower Body Blood Flow"],
+                  why: "Post-leg day recovery cardio",
+                },
+              ],
+            },
+            sunday: {
+              title: "Active Recovery + Core + Light Cardio",
+              duration: "45-60 minutes",
+              focus: "Recovery, Mobility, Core Strength",
+              muscles: "⚡ Core, 🤸 Mobility, ❤️ Cardio",
+              exercises: [
+                {
+                  name: "Dynamic Full Body Stretching",
+                  tier: "MOBILITY ESSENTIAL",
+                  sets: 1,
+                  reps: "15 minutes",
+                  load: "All major muscle groups",
+                  rest: "N/A",
+                  primaryMuscle: "🤸 All Muscle Groups",
+                  secondaryMuscles: ["Joint Mobility"],
+                  why: "Mobility restoration, circulation enhancement",
+                },
+                {
+                  name: "Foam Rolling",
+                  tier: "RECOVERY TOOL",
+                  sets: 1,
+                  reps: "10 minutes",
+                  load: "Legs, back, shoulders",
+                  rest: "N/A",
+                  primaryMuscle: "🤸 Fascia",
+                  secondaryMuscles: ["All Major Muscles"],
+                  why: "Myofascial release, recovery acceleration",
+                },
+                {
+                  name: "Hanging Knee Raises",
+                  tier: "CORE KING",
+                  sets: 4,
+                  reps: "12-15",
+                  load: "Bodyweight",
+                  rest: "90 seconds",
+                  primaryMuscle: "⚡ Core (Rectus Abdominis)",
+                  secondaryMuscles: ["Hip Flexors"],
+                  why: "Highest rectus abdominis activation",
+                },
+                {
+                  name: "Bicycle Crunches",
+                  tier: "CORE ISOLATION",
+                  sets: 4,
+                  reps: "20-30",
+                  load: "Bodyweight",
+                  rest: "60 seconds",
+                  primaryMuscle: "⚡ Obliques (External)",
+                  secondaryMuscles: ["Obliques (Internal)", "Core"],
+                  why: "Oblique activation, rotational strength",
+                },
+                {
+                  name: "Dead Bug",
+                  tier: "CORE STABILITY",
+                  sets: 3,
+                  reps: "12-15 each side",
+                  load: "Bodyweight",
+                  rest: "60 seconds",
+                  primaryMuscle: "⚡ Core (Deep Stabilizers)",
+                  secondaryMuscles: ["Transverse Abdominis"],
+                  why: "Core stability, anti-extension strength",
+                },
+                {
+                  name: "Side Planks",
+                  tier: "CORE STABILITY",
+                  sets: 3,
+                  reps: "30-45 seconds each side",
+                  load: "Bodyweight",
+                  rest: "60 seconds",
+                  primaryMuscle: "⚡ Obliques (Lateral)",
+                  secondaryMuscles: ["Core (Stabilizers)", "Shoulders"],
+                  why: "Lateral core strength, spine stability",
+                },
+                {
+                  name: "Mountain Climbers",
+                  tier: "CORE DYNAMIC",
+                  sets: 3,
+                  reps: "30 seconds",
+                  load: "Bodyweight",
+                  rest: "60 seconds",
+                  primaryMuscle: "⚡ Core (Dynamic)",
+                  secondaryMuscles: ["Hip Flexors", "Cardiovascular"],
+                  why: "Dynamic core strength, cardio element",
+                },
+                {
+                  name: "Active Recovery Cardio - Walk/Light Jog",
+                  tier: "RECOVERY CARDIO",
+                  sets: 1,
+                  reps: "25-30 minutes",
+                  load: "60-70% max HR",
+                  rest: "N/A",
+                  primaryMuscle: "❤️ Cardiovascular System",
+                  secondaryMuscles: ["Full Body Circulation"],
+                  why: "Active recovery, fat oxidation, cardiovascular health",
+                },
+              ],
+            },
+          };
 
-                this.init();
-            }
+          this.currentDay = "monday";
+          this.progress = this.loadProgress();
+          this.timerInterval = null;
+          this.timerDuration = 180;
+          this.timerRemaining = 180;
 
-            init() {
-                this.setupAudio();
-                this.setupEventListeners();
-                this.updateDisplay();
-                this.updateProgress();
-            }
+          this.init();
+        }
 
-            setupAudio() {
-                // Initialize audio on first user interaction
-                document.addEventListener('click', () => {
-                    if (!this.audioContext) {
-                        this.audioContext = new (window.AudioContext || window.webkitAudioContext)();
-                    }
-                }, { once: true });
-            }
+        init() {
+          this.setupAudio();
+          this.setupEventListeners();
+          this.updateDisplay();
+          this.updateProgress();
+        }
 
-            playSound(type = 'tap') {
-                if (!this.audioEnabled || !this.audioContext) return;
+        setupAudio() {
+          // Initialize audio on first user interaction
+          document.addEventListener(
+            "click",
+            () => {
+              if (!this.audioContext) {
+                this.audioContext = new (window.AudioContext ||
+                  window.webkitAudioContext)();
+              }
+            },
+            { once: true }
+          );
+        }
 
-                try {
-                    const sound = this.sounds[type];
-                    const oscillator = this.audioContext.createOscillator();
-                    const gainNode = this.audioContext.createGain();
+        playSound(type = "tap") {
+          if (!this.audioEnabled || !this.audioContext) return;
 
-                    oscillator.connect(gainNode);
-                    gainNode.connect(this.audioContext.destination);
+          try {
+            const sound = this.sounds[type];
+            const oscillator = this.audioContext.createOscillator();
+            const gainNode = this.audioContext.createGain();
 
-                    oscillator.frequency.setValueAtTime(sound.frequency, this.audioContext.currentTime);
-                    oscillator.type = sound.type || 'sine';
+            oscillator.connect(gainNode);
+            gainNode.connect(this.audioContext.destination);
 
-                    gainNode.gain.setValueAtTime(0.15, this.audioContext.currentTime);
-                    gainNode.gain.exponentialRampToValueAtTime(0.01, this.audioContext.currentTime + sound.duration);
+            oscillator.frequency.setValueAtTime(
+              sound.frequency,
+              this.audioContext.currentTime
+            );
+            oscillator.type = sound.type || "sine";
 
-                    oscillator.start(this.audioContext.currentTime);
-                    oscillator.stop(this.audioContext.currentTime + sound.duration);
-                } catch (error) {
-                    console.warn('Audio playback failed:', error);
-                }
-            }
+            gainNode.gain.setValueAtTime(0.15, this.audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(
+              0.01,
+              this.audioContext.currentTime + sound.duration
+            );
 
-            vibrate(pattern = [25]) {
-                if (!this.vibrationEnabled || !navigator.vibrate) return;
-                try {
-                    navigator.vibrate(pattern);
-                } catch (error) {
-                    console.warn('Vibration failed:', error);
-                }
-            }
+            oscillator.start(this.audioContext.currentTime);
+            oscillator.stop(this.audioContext.currentTime + sound.duration);
+          } catch (error) {
+            console.warn("Audio playback failed:", error);
+          }
+        }
 
-            setupEventListeners() {
-                // Day navigation
-                document.querySelectorAll('.day-btn').forEach(btn => {
-                    btn.addEventListener('click', (e) => {
-                        const day = btn.dataset.day;
-                        this.switchDay(day);
-                        this.playSound('tap');
-                        this.vibrate([25]);
-                    });
-                });
+        vibrate(pattern = [25]) {
+          if (!this.vibrationEnabled || !navigator.vibrate) return;
+          try {
+            navigator.vibrate(pattern);
+          } catch (error) {
+            console.warn("Vibration failed:", error);
+          }
+        }
 
-                // Control buttons
-                document.getElementById('audioToggle').addEventListener('click', () => {
-                    this.toggleAudio();
-                    this.playSound('tap');
-                });
+        setupEventListeners() {
+          // Day navigation
+          document.querySelectorAll(".day-btn").forEach((btn) => {
+            btn.addEventListener("click", (e) => {
+              const day = btn.dataset.day;
+              this.switchDay(day);
+              this.playSound("tap");
+              this.vibrate([25]);
+            });
+          });
 
-                document.getElementById('vibrationToggle').addEventListener('click', () => {
-                    this.toggleVibration();
-                });
+          // Control buttons
+          document
+            .getElementById("audioToggle")
+            .addEventListener("click", () => {
+              this.toggleAudio();
+              this.playSound("tap");
+            });
 
-                document.getElementById('darkModeToggle').addEventListener('click', () => {
-                    this.toggleDarkMode();
-                    this.playSound('tap');
-                    this.vibrate([25]);
-                });
+          document
+            .getElementById("vibrationToggle")
+            .addEventListener("click", () => {
+              this.toggleVibration();
+            });
 
-                document.getElementById('resetProgress').addEventListener('click', () => {
-                    this.resetProgress();
-                    this.playSound('complete');
-                    this.vibrate([100, 50, 100]);
-                });
+          document
+            .getElementById("darkModeToggle")
+            .addEventListener("click", () => {
+              this.toggleDarkMode();
+              this.playSound("tap");
+              this.vibrate([25]);
+            });
 
-                // Timer controls
-                document.getElementById('startTimer').addEventListener('click', () => {
-                    this.toggleTimer();
-                    this.playSound('timer');
-                });
+          document
+            .getElementById("resetProgress")
+            .addEventListener("click", () => {
+              this.resetProgress();
+              this.playSound("complete");
+              this.vibrate([100, 50, 100]);
+            });
 
-                document.getElementById('resetTimer').addEventListener('click', () => {
-                    this.resetTimer();
-                    this.playSound('tap');
-                });
+          // Timer controls
+          document
+            .getElementById("startTimer")
+            .addEventListener("click", () => {
+              this.toggleTimer();
+              this.playSound("timer");
+            });
 
-                document.getElementById('closeTimer').addEventListener('click', () => {
-                    this.hideModal('timerModal');
-                    this.playSound('tap');
-                });
+          document
+            .getElementById("resetTimer")
+            .addEventListener("click", () => {
+              this.resetTimer();
+              this.playSound("tap");
+            });
 
-                // Timer presets
-                document.querySelectorAll('.timer-preset').forEach(btn => {
-                    btn.addEventListener('click', () => {
-                        const time = parseInt(btn.dataset.time);
-                        this.setTimer(time);
-                        this.playSound('tap');
-                    });
-                });
+          document
+            .getElementById("closeTimer")
+            .addEventListener("click", () => {
+              this.hideModal("timerModal");
+              this.playSound("tap");
+            });
 
-                // Modal close on overlay click
-                document.getElementById('timerModal').addEventListener('click', (e) => {
-                    if (e.target === e.currentTarget) {
-                        this.hideModal('timerModal');
-                    }
-                });
-            }
+          // Timer presets
+          document.querySelectorAll(".timer-preset").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const time = parseInt(btn.dataset.time);
+              this.setTimer(time);
+              this.playSound("tap");
+            });
+          });
 
-            switchDay(day) {
-                this.currentDay = day;
-                
-                // Update active button
-                document.querySelectorAll('.day-btn').forEach(btn => {
-                    btn.classList.remove('active');
-                });
-                document.querySelector(`[data-day="${day}"]`).classList.add('active');
+          // Modal close on overlay click
+          document
+            .getElementById("timerModal")
+            .addEventListener("click", (e) => {
+              if (e.target === e.currentTarget) {
+                this.hideModal("timerModal");
+              }
+            });
+        }
 
-                this.updateDisplay();
-            }
+        switchDay(day) {
+          this.currentDay = day;
 
-            updateDisplay() {
-                const dayData = this.workoutData[this.currentDay];
-                
-                // Update header
-                document.getElementById('workoutTitle').textContent = dayData.title;
-                document.getElementById('workoutDuration').textContent = dayData.duration;
-                document.getElementById('exerciseCount').textContent = `${dayData.exercises.length} exercises`;
-                document.getElementById('workoutFocus').textContent = dayData.focus;
+          // Update active button
+          document.querySelectorAll(".day-btn").forEach((btn) => {
+            btn.classList.remove("active");
+          });
+          document.querySelector(`[data-day="${day}"]`).classList.add("active");
 
-                // Clear and populate exercises
-                const container = document.getElementById('exercisesContainer');
-                container.innerHTML = '';
+          this.updateDisplay();
+        }
 
-                dayData.exercises.forEach((exercise, index) => {
-                    const exerciseCard = this.createExerciseCard(exercise, index);
-                    container.appendChild(exerciseCard);
-                });
-            }
+        updateDisplay() {
+          const dayData = this.workoutData[this.currentDay];
 
-            createExerciseCard(exercise, index) {
-                const isCompleted = this.progress[`${this.currentDay}-${index}`] || false;
-                const div = document.createElement('div');
-                div.className = `exercise-card ${isCompleted ? 'completed' : ''}`;
+          // Update header
+          document.getElementById("workoutTitle").textContent = dayData.title;
+          document.getElementById("workoutDuration").textContent =
+            dayData.duration;
+          document.getElementById(
+            "exerciseCount"
+          ).textContent = `${dayData.exercises.length} exercises`;
+          document.getElementById("workoutFocus").textContent = dayData.focus;
 
-                div.innerHTML = `
+          // Clear and populate exercises
+          const container = document.getElementById("exercisesContainer");
+          container.innerHTML = "";
+
+          dayData.exercises.forEach((exercise, index) => {
+            const exerciseCard = this.createExerciseCard(exercise, index);
+            container.appendChild(exerciseCard);
+          });
+        }
+
+        createExerciseCard(exercise, index) {
+          const isCompleted =
+            this.progress[`${this.currentDay}-${index}`] || false;
+          const div = document.createElement("div");
+          div.className = `exercise-card ${isCompleted ? "completed" : ""}`;
+
+          div.innerHTML = `
                     <div class="exercise-header">
                         <div class="exercise-info">
                             <div class="exercise-name">
                                 ${exercise.name}
-                                <span class="exercise-tier ${exercise.tier.includes('COMPOUND') ? 'compound' : 'isolation'}">
+                                <span class="exercise-tier ${
+                                  exercise.tier.includes("COMPOUND")
+                                    ? "compound"
+                                    : "isolation"
+                                }">
                                     ${exercise.tier}
                                 </span>
                             </div>
                             <div class="muscle-targeting">
-                                <div class="primary-muscle">${exercise.primaryMuscle}</div>
+                                <div class="primary-muscle">${
+                                  exercise.primaryMuscle
+                                }</div>
                                 <div class="secondary-muscles">
-                                    ${exercise.secondaryMuscles.map(muscle => 
-                                        `<span class="secondary-muscle">${muscle}</span>`
-                                    ).join('')}
+                                    ${exercise.secondaryMuscles
+                                      .map(
+                                        (muscle) =>
+                                          `<span class="secondary-muscle">${muscle}</span>`
+                                      )
+                                      .join("")}
                                 </div>
                             </div>
                         </div>
@@ -2038,275 +2155,328 @@
                     </div>
                     <div class="exercise-actions">
                         <div class="checkbox-container" data-index="${index}">
-                            <div class="custom-checkbox ${isCompleted ? 'checked' : ''}"></div>
+                            <div class="custom-checkbox ${
+                              isCompleted ? "checked" : ""
+                            }"></div>
                             <span>Mark as completed</span>
                         </div>
                         <div class="action-buttons">
-                            <button class="action-btn timer" data-rest="${exercise.rest}">Start Timer</button>
+                            <button class="action-btn timer" data-rest="${
+                              exercise.rest
+                            }">Start Timer</button>
                         </div>
                     </div>
                 `;
 
-                // Add event listeners
-                const checkbox = div.querySelector('.checkbox-container');
-                checkbox.addEventListener('click', () => {
-                    this.toggleExerciseComplete(index);
-                    this.playSound('success');
-                    this.vibrate([50, 50, 50]);
-                });
+          // Add event listeners
+          const checkbox = div.querySelector(".checkbox-container");
+          checkbox.addEventListener("click", () => {
+            this.toggleExerciseComplete(index);
+            this.playSound("success");
+            this.vibrate([50, 50, 50]);
+          });
 
-                const timerBtn = div.querySelector('.action-btn.timer');
-                timerBtn.addEventListener('click', () => {
-                    this.startTimerFromExercise(exercise.rest);
-                    this.playSound('tap');
-                    this.vibrate([25]);
-                });
+          const timerBtn = div.querySelector(".action-btn.timer");
+          timerBtn.addEventListener("click", () => {
+            this.startTimerFromExercise(exercise.rest);
+            this.playSound("tap");
+            this.vibrate([25]);
+          });
 
-                return div;
-            }
-
-            toggleExerciseComplete(index) {
-                const key = `${this.currentDay}-${index}`;
-                this.progress[key] = !this.progress[key];
-                
-                this.saveProgress();
-                this.updateDisplay();
-                this.updateProgress();
-                
-                if (this.progress[key]) {
-                    this.showNotification('✅ Exercise completed! Great work!', 'success');
-                }
-            }
-
-            startTimerFromExercise(restTime) {
-                let seconds = 180; // default
-                
-                if (restTime.includes('90') || restTime.includes('60')) seconds = 90;
-                else if (restTime.includes('2 min')) seconds = 120;
-                else if (restTime.includes('4 min')) seconds = 240;
-                
-                this.setTimer(seconds);
-                this.showModal('timerModal');
-            }
-
-            setTimer(seconds) {
-                this.timerDuration = seconds;
-                this.timerRemaining = seconds;
-                this.updateTimerDisplay();
-                
-                // Update preset buttons
-                document.querySelectorAll('.timer-preset').forEach(btn => {
-                    btn.classList.remove('active');
-                    if (parseInt(btn.dataset.time) === seconds) {
-                        btn.classList.add('active');
-                    }
-                });
-            }
-
-            toggleTimer() {
-                const btn = document.getElementById('startTimer');
-                
-                if (this.timerInterval) {
-                    // Pause timer
-                    clearInterval(this.timerInterval);
-                    this.timerInterval = null;
-                    btn.textContent = 'Start';
-                } else {
-                    // Start timer
-                    this.timerInterval = setInterval(() => {
-                        this.timerRemaining--;
-                        this.updateTimerDisplay();
-                        
-                        if (this.timerRemaining <= 0) {
-                            this.timerComplete();
-                        }
-                    }, 1000);
-                    btn.textContent = 'Pause';
-                }
-            }
-
-            resetTimer() {
-                if (this.timerInterval) {
-                    clearInterval(this.timerInterval);
-                    this.timerInterval = null;
-                }
-                
-                this.timerRemaining = this.timerDuration;
-                this.updateTimerDisplay();
-                document.getElementById('startTimer').textContent = 'Start';
-            }
-
-            updateTimerDisplay() {
-                const minutes = Math.floor(this.timerRemaining / 60);
-                const seconds = this.timerRemaining % 60;
-                const display = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
-                document.getElementById('timerDisplay').textContent = display;
-            }
-
-            timerComplete() {
-                this.resetTimer();
-                this.playSound('complete');
-                this.vibrate([200, 100, 200]);
-                this.showNotification('⏰ Rest period complete! Time for your next set! 💪', 'success');
-            }
-
-            toggleAudio() {
-                this.audioEnabled = !this.audioEnabled;
-                const btn = document.getElementById('audioToggle');
-                btn.textContent = this.audioEnabled ? '🔊 Audio: ON' : '🔇 Audio: OFF';
-                btn.classList.toggle('active', this.audioEnabled);
-                
-                if (this.audioEnabled) {
-                    this.playSound('success');
-                }
-            }
-
-            toggleVibration() {
-                this.vibrationEnabled = !this.vibrationEnabled;
-                const btn = document.getElementById('vibrationToggle');
-                btn.textContent = this.vibrationEnabled ? '📳 Vibration: ON' : '📴 Vibration: OFF';
-                btn.classList.toggle('active', this.vibrationEnabled);
-                
-                if (this.vibrationEnabled) {
-                    this.vibrate([50, 50, 50]);
-                }
-            }
-
-            toggleDarkMode() {
-                this.darkModeEnabled = !this.darkModeEnabled;
-                document.body.classList.toggle('dark-mode', this.darkModeEnabled);
-                
-                const btn = document.getElementById('darkModeToggle');
-                btn.textContent = this.darkModeEnabled ? '☀️ Dark Mode: ON' : '🌙 Dark Mode: OFF';
-                btn.classList.toggle('active', this.darkModeEnabled);
-                
-                this.showNotification(
-                    this.darkModeEnabled ? '🌙 Dark mode enabled' : '☀️ Light mode enabled',
-                    'success'
-                );
-            }
-
-            resetProgress() {
-                if (confirm('Are you sure you want to reset all progress? This cannot be undone.')) {
-                    this.progress = {};
-                    this.saveProgress();
-                    this.updateDisplay();
-                    this.updateProgress();
-                    this.showNotification('🔄 Progress reset successfully!', 'success');
-                }
-            }
-
-            updateProgress() {
-                const totalExercises = Object.values(this.workoutData).reduce((sum, day) => sum + day.exercises.length, 0);
-                const completedExercises = Object.keys(this.progress).filter(key => this.progress[key]).length;
-                const percentage = totalExercises > 0 ? Math.round((completedExercises / totalExercises) * 100) : 0;
-                
-                // Update progress circle
-                const circumference = 2 * Math.PI * 50;
-                const offset = circumference * (1 - (completedExercises / totalExercises));
-                document.getElementById('progressCircle').style.strokeDashoffset = offset;
-                
-                // Update stats
-                document.getElementById('progressText').textContent = `${percentage}%`;
-                document.getElementById('completedExercises').textContent = completedExercises;
-                document.getElementById('totalExercises').textContent = totalExercises;
-                
-                // Count active days
-                const activeDays = new Set();
-                Object.keys(this.progress).forEach(key => {
-                    if (this.progress[key]) {
-                        activeDays.add(key.split('-')[0]);
-                    }
-                });
-                document.getElementById('activeDays').textContent = activeDays.size;
-            }
-
-            showModal(modalId) {
-                document.getElementById(modalId).classList.add('active');
-            }
-
-            hideModal(modalId) {
-                document.getElementById(modalId).classList.remove('active');
-            }
-
-            showNotification(message, type = 'success') {
-                const notification = document.createElement('div');
-                notification.className = `notification ${type}`;
-                notification.textContent = message;
-                
-                document.body.appendChild(notification);
-                
-                setTimeout(() => notification.classList.add('show'), 100);
-                setTimeout(() => {
-                    notification.classList.remove('show');
-                    setTimeout(() => document.body.removeChild(notification), 300);
-                }, 3000);
-            }
-
-            saveProgress() {
-                try {
-                    localStorage.setItem('hypertrophy-progress', JSON.stringify(this.progress));
-                    localStorage.setItem('hypertrophy-settings', JSON.stringify({
-                        audioEnabled: this.audioEnabled,
-                        vibrationEnabled: this.vibrationEnabled,
-                        darkModeEnabled: this.darkModeEnabled
-                    }));
-                } catch (error) {
-                    console.warn('Failed to save progress:', error);
-                }
-            }
-
-            loadProgress() {
-                try {
-                    const progress = localStorage.getItem('hypertrophy-progress');
-                    const settings = localStorage.getItem('hypertrophy-settings');
-                    
-                    if (settings) {
-                        const parsedSettings = JSON.parse(settings);
-                        this.audioEnabled = parsedSettings.audioEnabled !== false;
-                        this.vibrationEnabled = parsedSettings.vibrationEnabled !== false;
-                        this.darkModeEnabled = parsedSettings.darkModeEnabled === true;
-                        
-                        // Apply dark mode if enabled
-                        if (this.darkModeEnabled) {
-                            document.body.classList.add('dark-mode');
-                        }
-                        
-                        // Update button states
-                        setTimeout(() => {
-                            const audioBtn = document.getElementById('audioToggle');
-                            const vibrationBtn = document.getElementById('vibrationToggle');
-                            const darkModeBtn = document.getElementById('darkModeToggle');
-                            
-                            if (audioBtn) {
-                                audioBtn.textContent = this.audioEnabled ? '🔊 Audio: ON' : '🔇 Audio: OFF';
-                                audioBtn.classList.toggle('active', this.audioEnabled);
-                            }
-                            
-                            if (vibrationBtn) {
-                                vibrationBtn.textContent = this.vibrationEnabled ? '📳 Vibration: ON' : '📴 Vibration: OFF';
-                                vibrationBtn.classList.toggle('active', this.vibrationEnabled);
-                            }
-                            
-                            if (darkModeBtn) {
-                                darkModeBtn.textContent = this.darkModeEnabled ? '☀️ Dark Mode: ON' : '🌙 Dark Mode: OFF';
-                                darkModeBtn.classList.toggle('active', this.darkModeEnabled);
-                            }
-                        }, 10);
-                    }
-                    
-                    return progress ? JSON.parse(progress) : {};
-                } catch (error) {
-                    console.warn('Failed to load progress:', error);
-                    return {};
-                }
-            }
+          return div;
         }
 
-        // Initialize app when DOM is ready
-        document.addEventListener('DOMContentLoaded', () => {
-            new UltimateHypertrophyApp();
-        });
+        toggleExerciseComplete(index) {
+          const key = `${this.currentDay}-${index}`;
+          this.progress[key] = !this.progress[key];
+
+          this.saveProgress();
+          this.updateDisplay();
+          this.updateProgress();
+
+          if (this.progress[key]) {
+            this.showNotification(
+              "✅ Exercise completed! Great work!",
+              "success"
+            );
+          }
+        }
+
+        startTimerFromExercise(restTime) {
+          let seconds = 180; // default
+
+          if (restTime.includes("90") || restTime.includes("60")) seconds = 90;
+          else if (restTime.includes("2 min")) seconds = 120;
+          else if (restTime.includes("4 min")) seconds = 240;
+
+          this.setTimer(seconds);
+          this.showModal("timerModal");
+        }
+
+        setTimer(seconds) {
+          this.timerDuration = seconds;
+          this.timerRemaining = seconds;
+          this.updateTimerDisplay();
+
+          // Update preset buttons
+          document.querySelectorAll(".timer-preset").forEach((btn) => {
+            btn.classList.remove("active");
+            if (parseInt(btn.dataset.time) === seconds) {
+              btn.classList.add("active");
+            }
+          });
+        }
+
+        toggleTimer() {
+          const btn = document.getElementById("startTimer");
+
+          if (this.timerInterval) {
+            // Pause timer
+            clearInterval(this.timerInterval);
+            this.timerInterval = null;
+            btn.textContent = "Start";
+          } else {
+            // Start timer
+            this.timerInterval = setInterval(() => {
+              this.timerRemaining--;
+              this.updateTimerDisplay();
+
+              if (this.timerRemaining <= 0) {
+                this.timerComplete();
+              }
+            }, 1000);
+            btn.textContent = "Pause";
+          }
+        }
+
+        resetTimer() {
+          if (this.timerInterval) {
+            clearInterval(this.timerInterval);
+            this.timerInterval = null;
+          }
+
+          this.timerRemaining = this.timerDuration;
+          this.updateTimerDisplay();
+          document.getElementById("startTimer").textContent = "Start";
+        }
+
+        updateTimerDisplay() {
+          const minutes = Math.floor(this.timerRemaining / 60);
+          const seconds = this.timerRemaining % 60;
+          const display = `${minutes.toString().padStart(2, "0")}:${seconds
+            .toString()
+            .padStart(2, "0")}`;
+          document.getElementById("timerDisplay").textContent = display;
+        }
+
+        timerComplete() {
+          this.resetTimer();
+          this.playSound("complete");
+          this.vibrate([200, 100, 200]);
+          this.showNotification(
+            "⏰ Rest period complete! Time for your next set! 💪",
+            "success"
+          );
+        }
+
+        toggleAudio() {
+          this.audioEnabled = !this.audioEnabled;
+          const btn = document.getElementById("audioToggle");
+          btn.textContent = this.audioEnabled
+            ? "🔊 Audio: ON"
+            : "🔇 Audio: OFF";
+          btn.classList.toggle("active", this.audioEnabled);
+
+          if (this.audioEnabled) {
+            this.playSound("success");
+          }
+        }
+
+        toggleVibration() {
+          this.vibrationEnabled = !this.vibrationEnabled;
+          const btn = document.getElementById("vibrationToggle");
+          btn.textContent = this.vibrationEnabled
+            ? "📳 Vibration: ON"
+            : "📴 Vibration: OFF";
+          btn.classList.toggle("active", this.vibrationEnabled);
+
+          if (this.vibrationEnabled) {
+            this.vibrate([50, 50, 50]);
+          }
+        }
+
+        toggleDarkMode() {
+          this.darkModeEnabled = !this.darkModeEnabled;
+          document.body.classList.toggle("dark-mode", this.darkModeEnabled);
+
+          const btn = document.getElementById("darkModeToggle");
+          btn.textContent = this.darkModeEnabled
+            ? "☀️ Dark Mode: ON"
+            : "🌙 Dark Mode: OFF";
+          btn.classList.toggle("active", this.darkModeEnabled);
+
+          this.showNotification(
+            this.darkModeEnabled
+              ? "🌙 Dark mode enabled"
+              : "☀️ Light mode enabled",
+            "success"
+          );
+        }
+
+        resetProgress() {
+          if (
+            confirm(
+              "Are you sure you want to reset all progress? This cannot be undone."
+            )
+          ) {
+            this.progress = {};
+            this.saveProgress();
+            this.updateDisplay();
+            this.updateProgress();
+            this.showNotification("🔄 Progress reset successfully!", "success");
+          }
+        }
+
+        updateProgress() {
+          const totalExercises = Object.values(this.workoutData).reduce(
+            (sum, day) => sum + day.exercises.length,
+            0
+          );
+          const completedExercises = Object.keys(this.progress).filter(
+            (key) => this.progress[key]
+          ).length;
+          const percentage =
+            totalExercises > 0
+              ? Math.round((completedExercises / totalExercises) * 100)
+              : 0;
+
+          // Update progress circle
+          const circumference = 2 * Math.PI * 50;
+          const offset =
+            circumference * (1 - completedExercises / totalExercises);
+          document.getElementById("progressCircle").style.strokeDashoffset =
+            offset;
+
+          // Update stats
+          document.getElementById(
+            "progressText"
+          ).textContent = `${percentage}%`;
+          document.getElementById("completedExercises").textContent =
+            completedExercises;
+          document.getElementById("totalExercises").textContent =
+            totalExercises;
+
+          // Count active days
+          const activeDays = new Set();
+          Object.keys(this.progress).forEach((key) => {
+            if (this.progress[key]) {
+              activeDays.add(key.split("-")[0]);
+            }
+          });
+          document.getElementById("activeDays").textContent = activeDays.size;
+        }
+
+        showModal(modalId) {
+          document.getElementById(modalId).classList.add("active");
+        }
+
+        hideModal(modalId) {
+          document.getElementById(modalId).classList.remove("active");
+        }
+
+        showNotification(message, type = "success") {
+          const notification = document.createElement("div");
+          notification.className = `notification ${type}`;
+          notification.textContent = message;
+
+          document.body.appendChild(notification);
+
+          setTimeout(() => notification.classList.add("show"), 100);
+          setTimeout(() => {
+            notification.classList.remove("show");
+            setTimeout(() => document.body.removeChild(notification), 300);
+          }, 3000);
+        }
+
+        saveProgress() {
+          try {
+            localStorage.setItem(
+              "hypertrophy-progress",
+              JSON.stringify(this.progress)
+            );
+            localStorage.setItem(
+              "hypertrophy-settings",
+              JSON.stringify({
+                audioEnabled: this.audioEnabled,
+                vibrationEnabled: this.vibrationEnabled,
+                darkModeEnabled: this.darkModeEnabled,
+              })
+            );
+          } catch (error) {
+            console.warn("Failed to save progress:", error);
+          }
+        }
+
+        loadProgress() {
+          try {
+            const progress = localStorage.getItem("hypertrophy-progress");
+            const settings = localStorage.getItem("hypertrophy-settings");
+
+            if (settings) {
+              const parsedSettings = JSON.parse(settings);
+              this.audioEnabled = parsedSettings.audioEnabled !== false;
+              this.vibrationEnabled = parsedSettings.vibrationEnabled !== false;
+              this.darkModeEnabled = parsedSettings.darkModeEnabled === true;
+
+              // Apply dark mode if enabled
+              if (this.darkModeEnabled) {
+                document.body.classList.add("dark-mode");
+              }
+
+              // Update button states
+              setTimeout(() => {
+                const audioBtn = document.getElementById("audioToggle");
+                const vibrationBtn = document.getElementById("vibrationToggle");
+                const darkModeBtn = document.getElementById("darkModeToggle");
+
+                if (audioBtn) {
+                  audioBtn.textContent = this.audioEnabled
+                    ? "🔊 Audio: ON"
+                    : "🔇 Audio: OFF";
+                  audioBtn.classList.toggle("active", this.audioEnabled);
+                }
+
+                if (vibrationBtn) {
+                  vibrationBtn.textContent = this.vibrationEnabled
+                    ? "📳 Vibration: ON"
+                    : "📴 Vibration: OFF";
+                  vibrationBtn.classList.toggle(
+                    "active",
+                    this.vibrationEnabled
+                  );
+                }
+
+                if (darkModeBtn) {
+                  darkModeBtn.textContent = this.darkModeEnabled
+                    ? "☀️ Dark Mode: ON"
+                    : "🌙 Dark Mode: OFF";
+                  darkModeBtn.classList.toggle("active", this.darkModeEnabled);
+                }
+              }, 10);
+            }
+
+            return progress ? JSON.parse(progress) : {};
+          } catch (error) {
+            console.warn("Failed to load progress:", error);
+            return {};
+          }
+        }
+      }
+
+      // Initialize app when DOM is ready
+      document.addEventListener("DOMContentLoaded", () => {
+        new UltimateHypertrophyApp();
+      });
     </script>
-</body>
+  </body>
 </html>
